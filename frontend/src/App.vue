@@ -26,7 +26,13 @@ import {
 	Trash2,
 	RefreshCw,
 	Menu,
+	Moon,
+	Sun,
+	Circle,
+	CircleCheck,
 } from "@lucide/vue";
+import documentsIcon from "./questflows/icons/documents.svg";
+import signIcon from "./questflows/icons/sign.svg";
 import { api, date, downloadUrl, upload } from "./api";
 import { __ } from "./translation";
 const PdfPage = defineAsyncComponent(() => import("./components/PdfPage.vue"));
@@ -237,6 +243,10 @@ const isSigner = computed(() => route.value.startsWith("/sign/"));
 const token = computed(() => decodeURIComponent(route.value.split("/")[2] || ""));
 const view = computed(() => (isSigner.value ? "sign" : creatingTemplate.value ? "new" : route.value.split("/")[2] || "documents"));
 const isPending = computed(() => view.value === "my-sign");
+// a signer with no document to show (old link, or just declined) gets the message as the page
+const signerMessage = computed(() =>
+	isSigner.value && !loading.value && !signContext.value ? error.value || notice.value : "",
+);
 const isTemplate = computed(() => view.value === "templates");
 const filteredStatus = computed(
 	() =>
@@ -255,6 +265,7 @@ const ownFields = computed(() =>
 		(f) => f.editable && !["Label", "Date Signed"].includes(f.field_type),
 	),
 );
+const requiredTotal = computed(() => ownFields.value.filter((f) => f.required).length);
 const requiredRemaining = computed(
 	() => ownFields.value.filter((f) => f.required && !fieldComplete(f)).length,
 );
@@ -400,6 +411,7 @@ function statusClass(status) {
 			Declined: "declined",
 			Expired: "draft",
 			Voided: "draft",
+			Active: "complete",
 		}[status] || "draft"
 	);
 }
@@ -741,7 +753,8 @@ onBeforeUnmount(() => {
 				>
 			</nav>
 			<div class="sidebar-bottom">
-				<button class="text-button" @click="setTheme(theme === 'dark' ? 'light' : 'dark')">
+				<button @click="setTheme(theme === 'dark' ? 'light' : 'dark')">
+					<component :is="theme === 'dark' ? Sun : Moon" :size="17" />
 					{{ theme === "dark" ? __("Light appearance") : __("Dark appearance") }}
 				</button>
 				<a href="/desk"><ArrowUpRight :size="16" /> {{ __("Back to ERPNext") }}</a
@@ -749,8 +762,8 @@ onBeforeUnmount(() => {
 					href="https://github.com/joscasjac/nesscale_sign"
 					target="_blank"
 					rel="noopener"
-					>{{ __("Source & documentation") }} <ExternalLink :size="13"
-				/></a>
+					><ExternalLink :size="16" /> {{ __("Source & documentation") }}</a
+				>
 				<div class="workspace-id">
 					<span class="avatar">{{ demo ? "D" : userInitial }}</span
 					><span
@@ -775,25 +788,20 @@ onBeforeUnmount(() => {
 					class="mobile-menu"
 					compact
 					@home="goHome"
-				/><span v-if="!isSigner" class="breadcrumb"
-					>{{ __("Workspace") }} <span>/</span>
-					{{
-						isTemplate ? __("Templates") : view === "settings" ? __("Settings") : __("Documents")
-					}}</span
-				><button
+				/><button
 					v-if="isSigner"
-					class="text-button"
+					class="icon-button"
+					:aria-label="theme === 'dark' ? __('Light appearance') : __('Dark appearance')"
+					:title="theme === 'dark' ? __('Light appearance') : __('Dark appearance')"
 					@click="setTheme(theme === 'dark' ? 'light' : 'dark')"
 				>
-					{{ theme === "dark" ? __("Light appearance") : __("Dark appearance") }}</button
-				><span class="topbar-note">{{
-					isSigner ? __("Document signing") : demo ? __("Local preview") : __("ERPNext workspace")
-				}}</span>
+					<component :is="theme === 'dark' ? Sun : Moon" :size="18" />
+				</button>
 			</header>
-			<div v-if="error" role="alert" class="error global-message">
+			<div v-if="error && !signerMessage" role="alert" class="error global-message">
 				{{ error }} <button class="text-button" @click="load">{{ __("Reload") }}</button>
 			</div>
-			<div v-if="notice" role="status" class="notice global-message">{{ notice }}</div>
+			<div v-if="notice && !signerMessage" role="status" class="notice global-message">{{ notice }}</div>
 			<div v-if="loading" class="loading-state" role="status">{{ __("Loading your workspace…") }}</div>
 			<template v-else>
 				<section
@@ -964,7 +972,7 @@ onBeforeUnmount(() => {
 							</tbody>
 						</table>
 						<div v-if="!rows.length" class="empty">
-							<FileText :size="32" />
+							<img class="empty-icon" :src="isPending ? signIcon : documentsIcon" alt="" />
 							<h2>
 								{{
 									query
@@ -1152,7 +1160,9 @@ onBeforeUnmount(() => {
 									><span
 										:class="[
 											'status',
-											s.status === 'Signed' ? 'complete' : 'waiting',
+											{ Signed: 'complete', Declined: 'declined', Pending: 'draft' }[
+												s.status
+											] || 'waiting',
 										]"
 										><i />{{ __(s.status) }}</span
 									>
@@ -1357,7 +1367,7 @@ onBeforeUnmount(() => {
 						</div>
 						<span
 							:class="['status', settings.email_configured ? 'complete' : 'waiting']"
-							>{{ settings.email_configured ? __("Configured") : __("Needs setup") }}</span
+							><i />{{ settings.email_configured ? __("Configured") : __("Needs setup") }}</span
 						><a class="button" href="/desk/email-account"
 							>{{ __("Manage email") }} <ArrowUpRight :size="14"
 						/></a>
@@ -1376,7 +1386,7 @@ onBeforeUnmount(() => {
 						</div>
 						<span
 							:class="['status', settings.seal_configured ? 'complete' : 'waiting']"
-							>{{ settings.seal_configured ? __("Configured") : __("Not configured") }}</span
+							><i />{{ settings.seal_configured ? __("Configured") : __("Not configured") }}</span
 						><a
 							class="button"
 							href="https://github.com/joscasjac/nesscale_sign/blob/codex/open-esign/docs/SECURITY.md"
@@ -1446,6 +1456,15 @@ onBeforeUnmount(() => {
 						/></a>
 					</div>
 				</section>
+				<section
+					v-else-if="signerMessage"
+					class="empty signer-empty"
+					:role="error ? 'alert' : 'status'"
+				>
+					<img class="empty-icon" :src="signIcon" alt="" />
+					<h2>{{ signerMessage }}</h2>
+					<button v-if="error" @click="load">{{ __("Reload") }}</button>
+				</section>
 				<section v-else-if="isSigner && signContext" class="sign-content">
 					<FinalSigningDialog
 						:open="finalReviewOpen"
@@ -1472,11 +1491,14 @@ onBeforeUnmount(() => {
 					/>
 					<div class="page-title">
 						<div>
-							<p class="sender-line">
-								{{ __("{0} has shared a document with you", [signContext.envelope.sender_name]) }}
-							</p>
 							<h1>{{ signContext.envelope.title }}</h1>
 							<p>
+								{{ __("{0} has shared a document with you", [signContext.envelope.sender_name]) }}
+							</p>
+							<p
+								v-if="signContext.envelope.message || signContext.signer.can_sign"
+								class="sign-message"
+							>
 								{{
 									signContext.envelope.message ||
 									__("Please review the document before signing.")
@@ -1488,7 +1510,7 @@ onBeforeUnmount(() => {
 						v-if="signContext.envelope.status === 'Completed'"
 						class="completed-banner"
 					>
-						<Check :size="28" />
+						<Check />
 						<div>
 							<h2>{{ __("All signed. You’re done.") }}</h2>
 							<a
@@ -1516,8 +1538,22 @@ onBeforeUnmount(() => {
 							>{{ __("Completion certificate") }}</a
 						>
 					</div>
-					<div v-else-if="signContext.signer.status === 'Signed'" class="notice">
-						{{ __("Your signature is saved.") }}
+					<div
+						v-else-if="signContext.signer.status === 'Signed'"
+						class="completed-banner"
+						role="status"
+					>
+						<Check />
+						<div>
+							<h2>{{ __("Your signature is saved.") }}</h2>
+							<p>
+								{{
+									signContext.envelope.finalization_status === "Pending"
+										? __("We’re preparing the final document.")
+										: __("You’ll receive a copy when everyone has signed.")
+								}}
+							</p>
+						</div>
 						<a
 							v-if="signContext.envelope.completion_redirect_url"
 							:href="signContext.envelope.completion_redirect_url"
@@ -1527,13 +1563,9 @@ onBeforeUnmount(() => {
 									: '_self'
 							"
 							rel="noopener noreferrer"
+							class="button"
 							>{{ __("Continue") }}</a
 						>
-						{{
-							signContext.envelope.finalization_status === "Pending"
-								? __("We’re preparing the final document.")
-								: __("You’ll receive a copy when everyone has signed.")
-						}}
 					</div>
 					<div class="sign-layout">
 						<div class="document-stage">
@@ -1644,50 +1676,68 @@ onBeforeUnmount(() => {
 								<p class="sign-instruction">
 									{{ __("Click a highlighted field on the document, or start here. We’ll guide you through each required field.") }}
 								</p>
-								<button
-									type="button"
-									class="primary full"
-									v-if="requiredRemaining"
-									@click="continueSigning"
-								>
-									{{
-										ownFields.some(fieldComplete)
-											? __("Next required field")
-											: __("Start signing")
-									}}
-									<ArrowUpRight :size="16" />
-								</button>
-								<p role="status" class="sign-progress">
-									{{
-										__("{0} of {1} required fields complete", [
-											ownFields.filter((f) => f.required).length - requiredRemaining,
-											ownFields.filter((f) => f.required).length,
-										])
-									}}
+								<p v-if="!requiredRemaining" class="notice">
+									{{ __("All required fields are complete. Review the document, then confirm your consent to finish.") }}
 								</p>
+								<div class="sign-next">
+									<p role="status" class="sign-progress">
+										{{
+											__("{0} of {1} required fields complete", [
+												requiredTotal - requiredRemaining,
+												requiredTotal,
+											])
+										}}
+										<span class="sign-progress-bar" aria-hidden="true"
+											><i
+												:style="{
+													width:
+														(requiredTotal
+															? (1 - requiredRemaining / requiredTotal) * 100
+															: 100) + '%',
+												}"
+										/></span>
+									</p>
+									<button
+										type="button"
+										class="qf-btn primary go full"
+										v-if="requiredRemaining"
+										@click="continueSigning"
+									>
+										{{
+											ownFields.some(fieldComplete)
+												? __("Next required field")
+												: __("Start signing")
+										}}
+									</button>
+									<button
+										type="button"
+										v-else
+										class="qf-btn primary go full"
+										@click="openFinalReview"
+									>
+										{{ __("Review and finish") }}
+									</button>
+								</div>
 								<ol class="sign-field-list">
 									<li v-for="f in ownFields" :key="f.field_key">
-										<button type="button" @click="openSigningField(f)">
-											<span
-												>{{ fieldComplete(f) ? "✓" : "○" }}
-												{{ f.label || __(f.field_type) }}</span
+										<button
+											type="button"
+											:class="{ done: fieldComplete(f) }"
+											@click="openSigningField(f)"
+										>
+											<component
+												:is="fieldComplete(f) ? CircleCheck : Circle"
+												:size="18"
+												:aria-label="fieldComplete(f) ? __('Completed') : undefined"
+												:aria-hidden="!fieldComplete(f)"
+											/>
+											<span>{{ f.label || __(f.field_type) }}</span
 											><small
 												>{{ f.required ? __("Page {0}", [f.page]) : __("Page {0} · Optional", [f.page]) }}</small
 											>
 										</button>
 									</li>
 								</ol>
-								<p v-if="!requiredRemaining" class="notice">
-									{{ __("All required fields are complete. Review the document, then confirm your consent to finish.") }}
-								</p>
-								<button
-									type="button"
-									v-if="!requiredRemaining"
-									class="primary full"
-									@click="openFinalReview"
-								>
-									{{ __("Review and finish") }}
-								</button>
 								<p class="sign-footnote">
 									{{
 										requiredRemaining

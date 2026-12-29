@@ -1,5 +1,6 @@
 <script setup>
 import { ref, watch, nextTick } from "vue";
+import EditorButton from "./EditorButton.vue";
 const props = defineProps({
 	open: Boolean,
 	consent: Boolean,
@@ -28,14 +29,12 @@ watch(
 		<form @submit.prevent="consent && !busy && emit('submit')">
 			<div class="dialog-heading">
 				<h2 id="final-signing-title">{{ __("Ready to finish") }}</h2>
-				<button
-					type="button"
-					:aria-label="__('Back to document')"
+				<EditorButton
+					:label="__('Back to document')"
+					icon="X"
 					:disabled="busy"
 					@click="emit('close')"
-				>
-					×
-				</button>
+				/>
 			</div>
 			<p>{{ __("All required fields are complete. Confirm your consent to finish signing.") }}</p>
 			<label class="check-label consent"

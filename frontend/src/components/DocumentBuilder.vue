@@ -1165,9 +1165,11 @@ defineExpose({ prepare });
 			<aside v-if="selectedField" class="flow-properties">
 				<div class="dialog-heading">
 					<h2>{{ __("Field properties") }}</h2>
-					<button @click="selectedFieldId = null" :aria-label="__('Close field properties')">
-						×
-					</button>
+					<EditorButton
+						:label="__('Close field properties')"
+						icon="X"
+						@click="selectedFieldId = null"
+					/>
 				</div>
 				<label
 					>{{ __("Label") }}<input

@@ -1,5 +1,6 @@
 <script setup>
 import { ref, onMounted, nextTick, watch, onBeforeUnmount } from "vue";
+import { ChevronDown, GripVertical } from "@lucide/vue";
 import EditorButton from "./EditorButton.vue";
 import { api } from "../api";
 import { __ } from "../translation";
@@ -166,7 +167,7 @@ function reorder(role, to) {
 					modelValue.signers.find((s) => s.signer_email)?.signer_name ||
 					__("Select a contact")
 				}}</span
-				><span aria-hidden="true">⌄</span>
+				><ChevronDown :size="16" aria-hidden="true" />
 			</button>
 			<div v-if="choosing" class="contact-dropdown" @keydown.esc.stop="choosing = false">
 				<input
@@ -217,7 +218,7 @@ function reorder(role, to) {
 					@keydown.down.prevent="reorder(s.role_key, i + 1)"
 				>
 					<span>{{ i + 1 }}</span
-					>⠿</button
+					><GripVertical :size="14" aria-hidden="true" /></button
 				><span class="recipient-avatar">{{
 					s.signer_name
 						.split(" ")

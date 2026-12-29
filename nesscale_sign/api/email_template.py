@@ -85,7 +85,7 @@ def preview(data: dict | None = None):
 		subject = frappe.render_template(data.get("subject") or "", SAMPLE_CONTEXT)
 		message = frappe.render_template(data.get("response") or "", SAMPLE_CONTEXT)
 	except Exception as exc:
-		return {"subject": "", "message": f"<p style='color:#dc2626'>Template error: {exc}</p>"}
+		return {"subject": "", "message": f"<p style='color:#a3261c'>Template error: {exc}</p>"}
 	return {"subject": subject, "message": message}
 
 

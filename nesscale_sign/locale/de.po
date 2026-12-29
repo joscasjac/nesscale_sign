@@ -1,0 +1,2135 @@
+# German translations for nesscale_sign.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the nesscale_sign project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nesscale_sign VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-21 23:34+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: de\n"
+"Language-Team: de <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "1 required field remaining"
+msgstr "1 Pflichtfeld verbleibend"
+
+msgid "A PDF file is required."
+msgstr "Eine PDF-Datei ist erforderlich."
+
+msgid "A certificate-based PDF seal was applied. Validate its certificate trust in your PDF reader."
+msgstr "Ein zertifikatsbasiertes PDF-Siegel wurde angebracht. Prüfen Sie die Vertrauenswürdigkeit des Zertifikats in Ihrem PDF-Reader."
+
+msgid "A clear record, at every step."
+msgstr "Eine lückenlose Dokumentation, bei jedem Schritt."
+
+msgid "A copy is ready for your records."
+msgstr "Eine Kopie für Ihre Unterlagen liegt bereit."
+
+msgid "A dependable setup for every document you send."
+msgstr "Eine zuverlässige Grundlage für jedes Dokument, das Sie versenden."
+
+msgid "A document can contain at most 500 fields."
+msgstr "Ein Dokument kann höchstens 500 Felder enthalten."
+
+msgid "A short note about this document"
+msgstr "Eine kurze Notiz zu diesem Dokument"
+
+msgid "A visible signature is required."
+msgstr "Eine sichtbare Unterschrift ist erforderlich."
+
+msgid "AGPL-3.0 · Full source for this fork is publicly available."
+msgstr "AGPL-3.0 · Der vollständige Quellcode dieses Forks ist öffentlich verfügbar."
+
+msgid "Access Count"
+msgstr "Anzahl der Zugriffe"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Active templates"
+msgstr "Aktive Vorlagen"
+
+msgid "Activity"
+msgstr "Aktivität"
+
+msgid "Activity overview"
+msgstr "Aktivitätsübersicht"
+
+msgid "Add a document"
+msgstr "Dokument hinzufügen"
+
+msgid "Add an element"
+msgstr "Element hinzufügen"
+
+msgid "Add at least one signer before sending."
+msgstr "Fügen Sie vor dem Senden mindestens einen Unterzeichner hinzu."
+
+msgid "Add at least one signer role before publishing."
+msgstr "Fügen Sie vor dem Veröffentlichen mindestens eine Unterzeichnerrolle hinzu."
+
+msgid "Add attachment"
+msgstr "Anhang hinzufügen"
+
+msgid "Add contact"
+msgstr "Kontakt hinzufügen"
+
+msgid "Add new contact"
+msgstr "Neuen Kontakt hinzufügen"
+
+msgid "Add page"
+msgstr "Seite hinzufügen"
+
+msgid "Add recipient"
+msgstr "Empfänger hinzufügen"
+
+msgid "Add signing fields to your own document"
+msgstr "Unterschriftsfelder zu Ihrem eigenen Dokument hinzufügen"
+
+msgid "Add text to your document."
+msgstr "Fügen Sie Ihrem Dokument Text hinzu."
+
+msgid "Add variable"
+msgstr "Variable hinzufügen"
+
+msgid "Adopt signature & continue"
+msgstr "Unterschrift übernehmen und fortfahren"
+
+msgid "Adopt your signature"
+msgstr "Ihre Unterschrift übernehmen"
+
+msgid "Agent"
+msgstr "Agent"
+
+msgid "Align center"
+msgstr "Zentriert"
+
+msgid "Align left"
+msgstr "Linksbündig"
+
+msgid "Align right"
+msgstr "Rechtsbündig"
+
+msgid "Alignment"
+msgstr "Ausrichtung"
+
+msgid "All documents"
+msgstr "Alle Dokumente"
+
+msgid "All recipients can sign at the same time."
+msgstr "Alle Empfänger können gleichzeitig unterschreiben."
+
+msgid "All required fields are complete. Confirm your consent to finish signing."
+msgstr "Alle Pflichtfelder sind ausgefüllt. Bestätigen Sie Ihre Einwilligung, um die Unterschrift abzuschließen."
+
+msgid "All required fields are complete. Review the document, then confirm your consent to finish."
+msgstr "Alle Pflichtfelder sind ausgefüllt. Prüfen Sie das Dokument und bestätigen Sie dann Ihre Einwilligung zum Abschließen."
+
+msgid "All signatures received. Preparing the completed PDF…"
+msgstr "Alle Unterschriften sind eingegangen. Das fertige PDF wird vorbereitet…"
+
+msgid "All signed. You’re done."
+msgstr "Alles unterschrieben. Sie sind fertig."
+
+msgid "All templates"
+msgstr "Alle Vorlagen"
+
+msgid "An editable revision is ready. Previous signing links are inactive; send again when ready."
+msgstr "Eine bearbeitbare Überarbeitung liegt bereit. Frühere Unterschriftslinks sind inaktiv; senden Sie das Dokument erneut, wenn Sie bereit sind."
+
+msgid "Application settings"
+msgstr "Anwendungseinstellungen"
+
+msgid "Apply & continue"
+msgstr "Anwenden und fortfahren"
+
+msgid "Apply a certificate-based seal to completed PDFs and completion records."
+msgstr "Ein zertifikatsbasiertes Siegel auf fertige PDFs und Abschlussnachweise anbringen."
+
+msgid "Archive"
+msgstr "Archivieren"
+
+msgid "Archived"
+msgstr "Archiviert"
+
+msgid "Assign every signing field to a recipient before sending."
+msgstr "Weisen Sie vor dem Senden jedes Unterschriftsfeld einem Empfänger zu."
+
+msgid "Attachment"
+msgstr "Anhang"
+
+msgid "Attachment upload failed."
+msgstr "Das Hochladen des Anhangs ist fehlgeschlagen."
+
+msgid "Attachments"
+msgstr "Anhänge"
+
+msgid "Audit Log entries are immutable and cannot be modified."
+msgstr "Einträge im Prüfprotokoll sind unveränderlich und können nicht geändert werden."
+
+msgid "Audit Log entries cannot be deleted."
+msgstr "Einträge im Prüfprotokoll können nicht gelöscht werden."
+
+msgid "Audit integrity check failed. Completion was stopped."
+msgstr "Die Integritätsprüfung des Prüfprotokolls ist fehlgeschlagen. Der Abschluss wurde gestoppt."
+
+msgid "Auth Method"
+msgstr "Authentifizierungsmethode"
+
+msgid "Auto Creation"
+msgstr "Automatische Erstellung"
+
+msgid "Auto-creation requires a normal DocType (not a child table or single)."
+msgstr "Die automatische Erstellung erfordert einen normalen DocType (keine untergeordnete Tabelle und kein Single)."
+
+msgid "Auto-send when ready"
+msgstr "Automatisch senden, sobald bereit"
+
+msgid "Automatically create an envelope from a document event."
+msgstr "Automatisch einen Umschlag aus einem Dokumentereignis erstellen."
+
+msgid "Automation"
+msgstr "Automatisierung"
+
+msgid "Awaiting me"
+msgstr "Warten auf mich"
+
+msgid "Awaiting my signature"
+msgstr "Warten auf meine Unterschrift"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Back to ERPNext"
+msgstr "Zurück zu ERPNext"
+
+msgid "Back to document"
+msgstr "Zurück zum Dokument"
+
+msgid "Back to editor"
+msgstr "Zurück zum Editor"
+
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+msgid "Black"
+msgstr "Schwarz"
+
+msgid "Black & white"
+msgstr "Schwarzweiß"
+
+msgid "Block margin"
+msgstr "Blockaußenabstand"
+
+msgid "Block padding"
+msgstr "Blockinnenabstand"
+
+msgid "Blocks"
+msgstr "Blöcke"
+
+msgid "Blue"
+msgstr "Blau"
+
+msgid "Bold"
+msgstr "Fett"
+
+msgid "Brand Color"
+msgstr "Markenfarbe"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Build a proposal or contract from scratch"
+msgstr "Ein Angebot oder einen Vertrag von Grund auf erstellen"
+
+msgid "Bulleted list"
+msgstr "Aufzählung"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Cannot publish a template without a PDF."
+msgstr "Eine Vorlage ohne PDF kann nicht veröffentlicht werden."
+
+msgid "Center"
+msgstr "Zentriert"
+
+msgid "Certificate Pdf"
+msgstr "Zertifikats-PDF"
+
+msgid "Certificate configured; trust is determined by the validating PDF reader."
+msgstr "Zertifikat konfiguriert; die Vertrauenswürdigkeit wird vom prüfenden PDF-Reader festgestellt."
+
+msgid "Certificate-based PDF sealing is not configured."
+msgstr "Zertifikatsbasierte PDF-Siegelung ist nicht konfiguriert."
+
+#, python-brace-format
+msgid "Change recipient {0}"
+msgstr "Empfänger {0} ändern"
+
+msgid "Changed field"
+msgstr "Geändertes Feld"
+
+msgid "Changes To (optional)"
+msgstr "Änderungen an (optional)"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "Checkbox"
+msgstr "Kontrollkästchen"
+
+msgid "Choose PDF files"
+msgstr "PDF-Dateien auswählen"
+
+msgid "Choose a PDF smaller than 15 MB."
+msgstr "Wählen Sie ein PDF mit weniger als 15 MB."
+
+msgid "Choose a PNG or JPG smaller than 2 MB."
+msgstr "Wählen Sie ein PNG oder JPG mit weniger als 2 MB."
+
+msgid "Choose a template"
+msgstr "Vorlage auswählen"
+
+msgid "Choose an existing reference document and its document type."
+msgstr "Wählen Sie ein vorhandenes Referenzdokument und dessen Dokumenttyp."
+
+msgid "Choose an option"
+msgstr "Option auswählen"
+
+msgid "Choose at most five files, totaling 10 MB or less."
+msgstr "Wählen Sie höchstens fünf Dateien mit insgesamt höchstens 10 MB."
+
+msgid "Choose how your signature will appear. It will be applied to your signature, initial and stamp fields when you finish signing."
+msgstr "Wählen Sie, wie Ihre Unterschrift erscheinen soll. Sie wird auf Ihre Unterschrifts-, Paraphen- und Stempelfelder angewendet, wenn Sie die Unterschrift abschließen."
+
+msgid "Choose primary contact"
+msgstr "Hauptkontakt auswählen"
+
+msgid "Choose recipient"
+msgstr "Empfänger auswählen"
+
+msgid "Choose up to 10 PDFs totaling 15 MB or less."
+msgstr "Wählen Sie bis zu 10 PDFs mit insgesamt höchstens 15 MB."
+
+msgid "Choose…"
+msgstr "Auswählen…"
+
+msgid "Classic"
+msgstr "Klassisch"
+
+msgid "Clear search"
+msgstr "Suche löschen"
+
+msgid "Clear signature"
+msgstr "Unterschrift löschen"
+
+msgid "Click a highlighted field on the document, or start here. We’ll guide you through each required field."
+msgstr "Klicken Sie auf ein hervorgehobenes Feld im Dokument oder beginnen Sie hier. Wir führen Sie durch jedes Pflichtfeld."
+
+msgid "Click or drag files here to upload"
+msgstr "Zum Hochladen Dateien hier anklicken oder hierher ziehen"
+
+msgid "Click to sign"
+msgstr "Zum Unterschreiben klicken"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Close contact form"
+msgstr "Kontaktformular schließen"
+
+msgid "Close field editor"
+msgstr "Feldeditor schließen"
+
+msgid "Close field properties"
+msgstr "Feldeigenschaften schließen"
+
+msgid "Close navigation"
+msgstr "Navigation schließen"
+
+msgid "Close properties"
+msgstr "Eigenschaften schließen"
+
+msgid "Close upload"
+msgstr "Upload schließen"
+
+msgid "Color"
+msgstr "Farbe"
+
+msgid "Column 1"
+msgstr "Spalte 1"
+
+msgid "Column 2"
+msgstr "Spalte 2"
+
+msgid "Company"
+msgstr "Unternehmen"
+
+#, python-brace-format
+msgid "Complete {0}"
+msgstr "{0} abschließen"
+
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+msgid "Completed On"
+msgstr "Abgeschlossen am"
+
+msgid "Completed document SHA-256"
+msgstr "SHA-256 des fertigen Dokuments"
+
+msgid "Completed documents"
+msgstr "Abgeschlossene Dokumente"
+
+msgid "Completion URL"
+msgstr "Abschluss-URL"
+
+msgid "Completion URL Target"
+msgstr "Ziel der Abschluss-URL"
+
+msgid "Completion certificate"
+msgstr "Abschlusszertifikat"
+
+msgid "Completion queued"
+msgstr "Abschluss in Warteschlange"
+
+msgid "Completion rate"
+msgstr "Abschlussquote"
+
+msgid "Completion record"
+msgstr "Abschlussnachweis"
+
+msgid "Completions in the last 30 days"
+msgstr "Abschlüsse in den letzten 30 Tagen"
+
+msgid "Config"
+msgstr "Konfiguration"
+
+msgid "Configure document triggers, field mappings and email templates in Desk."
+msgstr "Konfigurieren Sie Dokumentauslöser, Feldzuordnungen und E-Mail-Vorlagen im Desk."
+
+msgid "Configured"
+msgstr "Konfiguriert"
+
+msgid "Configured sender name"
+msgstr "Konfigurierter Absendername"
+
+msgid "Confirm decline"
+msgstr "Ablehnung bestätigen"
+
+msgid "Confirm void"
+msgstr "Ungültigmachen bestätigen"
+
+msgid "Consent text"
+msgstr "Einwilligungstext"
+
+msgid "Consent version"
+msgstr "Einwilligungsversion"
+
+msgid "Contact name"
+msgstr "Kontaktname"
+
+msgid "Continue"
+msgstr "Weiter"
+
+#, python-brace-format
+msgid "Copy {0}"
+msgstr "{0} kopieren"
+
+msgid "Could not copy. Select the variable name to copy it manually."
+msgstr "Kopieren nicht möglich. Markieren Sie den Variablennamen, um ihn manuell zu kopieren."
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Create a document"
+msgstr "Dokument erstellen"
+
+msgid "Create a document or upload a PDF, then add fields first."
+msgstr "Erstellen Sie ein Dokument oder laden Sie ein PDF hoch und fügen Sie dann zuerst Felder hinzu."
+
+msgid "Create a template"
+msgstr "Vorlage erstellen"
+
+msgid "Create an ERPNext contact and add them to this document."
+msgstr "Einen ERPNext-Kontakt erstellen und ihn diesem Dokument hinzufügen."
+
+msgid "Create and select"
+msgstr "Erstellen und auswählen"
+
+msgid "Create automatically from ERP records"
+msgstr "Automatisch aus ERP-Datensätzen erstellen"
+
+msgid "Create template"
+msgstr "Vorlage erstellen"
+
+msgid "Created"
+msgstr "Erstellt"
+
+msgid "Created date"
+msgstr "Erstellungsdatum"
+
+msgid "Creating…"
+msgstr "Wird erstellt…"
+
+msgid "Current Order"
+msgstr "Aktuelle Reihenfolge"
+
+msgid "Current Version"
+msgstr "Aktuelle Version"
+
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+msgid "Custom URL"
+msgstr "Benutzerdefinierte URL"
+
+msgid "Dark appearance"
+msgstr "Dunkles Erscheinungsbild"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Date Field"
+msgstr "Datumsfeld"
+
+msgid "Date Signed"
+msgstr "Unterschrieben am"
+
+msgid "Date field"
+msgstr "Datumsfeld"
+
+msgid "Days"
+msgstr "Tage"
+
+msgid "Days After"
+msgstr "Tage danach"
+
+msgid "Days Before"
+msgstr "Tage davor"
+
+msgid "Decline Reason"
+msgstr "Ablehnungsgrund"
+
+msgid "Decline to sign"
+msgstr "Unterschrift ablehnen"
+
+msgid "Declined"
+msgstr "Abgelehnt"
+
+msgid "Declined On"
+msgstr "Abgelehnt am"
+
+msgid "Default Expiry Days"
+msgstr "Standard-Ablauftage"
+
+msgid "Default Organization"
+msgstr "Standardorganisation"
+
+msgid "Default Sender Email"
+msgstr "Standard-Absender-E-Mail"
+
+msgid "Default Sender Name"
+msgstr "Standard-Absendername"
+
+msgid "Default Value"
+msgstr "Standardwert"
+
+msgid "Default expiry (days)"
+msgstr "Standardablauf (Tage)"
+
+msgid "Default invitation"
+msgstr "Standardeinladung"
+
+msgid "Default organization, support address, sender address and public signing URL."
+msgstr "Standardorganisation, Support-Adresse, Absenderadresse und öffentliche Unterschrifts-URL."
+
+msgid "Default sending account"
+msgstr "Standard-Sendekonto"
+
+msgid "Delete block"
+msgstr "Block löschen"
+
+msgid "Delete field"
+msgstr "Feld löschen"
+
+msgid "Delete page"
+msgstr "Seite löschen"
+
+msgid "Delete selected column"
+msgstr "Ausgewählte Spalte löschen"
+
+msgid "Delete selected row"
+msgstr "Ausgewählte Zeile löschen"
+
+msgid "Demo workspace"
+msgstr "Demo-Arbeitsbereich"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Detail"
+msgstr "Detail"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Device"
+msgstr "Gerät"
+
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+msgid "Divider"
+msgstr "Trennlinie"
+
+msgid "Document"
+msgstr "Dokument"
+
+msgid "Document builder"
+msgstr "Dokument-Builder"
+
+msgid "Document image"
+msgstr "Dokumentbild"
+
+msgid "Document integrity"
+msgstr "Dokumentintegrität"
+
+msgid "Document name"
+msgstr "Dokumentname"
+
+msgid "Document page"
+msgstr "Dokumentseite"
+
+msgid "Document page text"
+msgstr "Text der Dokumentseite"
+
+msgid "Document preview"
+msgstr "Dokumentvorschau"
+
+msgid "Document sent"
+msgstr "Dokument gesendet"
+
+msgid "Document settings"
+msgstr "Dokumenteinstellungen"
+
+msgid "Document signing"
+msgstr "Dokumente unterschreiben"
+
+msgid "Document source"
+msgstr "Dokumentquelle"
+
+msgid "Document status"
+msgstr "Dokumentstatus"
+
+msgid "Document title"
+msgstr "Dokumenttitel"
+
+msgid "Document variables"
+msgstr "Dokumentvariablen"
+
+msgid "Document voided"
+msgstr "Dokument für ungültig erklärt"
+
+msgid "Documents"
+msgstr "Dokumente"
+
+msgid "Download PDF"
+msgstr "PDF herunterladen"
+
+msgid "Downloaded"
+msgstr "Heruntergeladen"
+
+msgid "Draft"
+msgstr "Entwurf"
+
+msgid "Draft saved"
+msgstr "Entwurf gespeichert"
+
+msgid "Drafts"
+msgstr "Entwürfe"
+
+msgid "Drag recipients to change the order."
+msgstr "Ziehen Sie Empfänger, um die Reihenfolge zu ändern."
+
+msgid "Draw"
+msgstr "Zeichnen"
+
+msgid "Draw signature"
+msgstr "Unterschrift zeichnen"
+
+msgid "Drop a block here, or choose one from the left."
+msgstr "Ziehen Sie einen Block hierher oder wählen Sie links einen aus."
+
+msgid "Dropdown"
+msgstr "Dropdown"
+
+msgid "Duplicate"
+msgstr "Duplizieren"
+
+msgid "Duplicate block"
+msgstr "Block duplizieren"
+
+msgid "Duplicate field"
+msgstr "Feld duplizieren"
+
+msgid "ERP field mapping"
+msgstr "ERP-Feldzuordnung"
+
+msgid "ERPNext Signable Documents, Contracts and NDAs"
+msgstr "Unterschreibbare ERPNext-Dokumente, Verträge und NDAs"
+
+msgid "ERPNext contacts"
+msgstr "ERPNext-Kontakte"
+
+msgid "ERPNext document type (optional)"
+msgstr "ERPNext-Dokumenttyp (optional)"
+
+msgid "ERPNext workspace"
+msgstr "ERPNext-Arbeitsbereich"
+
+msgid "Each recipient signs after the previous person completes their action."
+msgstr "Jeder Empfänger unterschreibt, nachdem die vorherige Person ihre Aktion abgeschlossen hat."
+
+msgid "Each signer must have a unique email address."
+msgstr "Jeder Unterzeichner braucht eine eindeutige E-Mail-Adresse."
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Edit document"
+msgstr "Dokument bearbeiten"
+
+msgid "Edit email templates"
+msgstr "E-Mail-Vorlagen bearbeiten"
+
+msgid "Edit the invitations, reminders and completion emails used by the signing workflow."
+msgstr "Bearbeiten Sie die Einladungen, Erinnerungen und Abschluss-E-Mails, die im Unterschriftsablauf verwendet werden."
+
+msgid "Edit unsigned document"
+msgstr "Nicht unterschriebenes Dokument bearbeiten"
+
+#, python-brace-format
+msgid "Edit {0}"
+msgstr "{0} bearbeiten"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Email Defaults"
+msgstr "E-Mail-Standards"
+
+msgid "Email Field"
+msgstr "E-Mail-Feld"
+
+msgid "Email Footer"
+msgstr "E-Mail-Fußzeile"
+
+msgid "Email Message"
+msgstr "E-Mail-Nachricht"
+
+msgid "Email Queue"
+msgstr "E-Mail-Warteschlange"
+
+msgid "Email Subject"
+msgstr "E-Mail-Betreff"
+
+msgid "Email Wording Mode"
+msgstr "Modus der E-Mail-Formulierung"
+
+msgid "Email body"
+msgstr "E-Mail-Text"
+
+msgid "Email delivery"
+msgstr "E-Mail-Zustellung"
+
+msgid "Email field"
+msgstr "E-Mail-Feld"
+
+msgid "Email subject"
+msgstr "E-Mail-Betreff"
+
+msgid "Email template"
+msgstr "E-Mail-Vorlage"
+
+msgid "Email templates"
+msgstr "E-Mail-Vorlagen"
+
+msgid "Enforce Audit Chain"
+msgstr "Prüfkette erzwingen"
+
+msgid "Enter an email subject"
+msgstr "E-Mail-Betreff eingeben"
+
+msgid "Envelope"
+msgstr "Umschlag"
+
+msgid "Envelope is already in a final state."
+msgstr "Der Umschlag befindet sich bereits in einem Endstatus."
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Event"
+msgstr "Ereignis"
+
+msgid "Every agreement, from first send to final signature."
+msgstr "Jede Vereinbarung, vom ersten Versand bis zur letzten Unterschrift."
+
+msgid "Every signer needs an email address."
+msgstr "Jeder Unterzeichner braucht eine E-Mail-Adresse."
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "Expires On"
+msgstr "Läuft ab am"
+
+msgid "Expires on (optional)"
+msgstr "Läuft ab am (optional)"
+
+msgid "Expiry Days"
+msgstr "Ablauftage"
+
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+msgid "Field Filled"
+msgstr "Feld ausgefüllt"
+
+msgid "Field Key"
+msgstr "Feldschlüssel"
+
+msgid "Field Type"
+msgstr "Feldtyp"
+
+msgid "Field properties"
+msgstr "Feldeigenschaften"
+
+msgid "Field repeated across all pages."
+msgstr "Feld wird auf allen Seiten wiederholt."
+
+msgid "Fields Snapshot"
+msgstr "Feld-Snapshot"
+
+msgid "Fields sharing this id are repeats of one field across pages."
+msgstr "Felder mit dieser ID sind Wiederholungen eines Felds über mehrere Seiten."
+
+msgid "Fill from a contact"
+msgstr "Aus einem Kontakt ausfüllen"
+
+msgid "Fillable fields"
+msgstr "Ausfüllbare Felder"
+
+msgid "Filled"
+msgstr "Ausgefüllt"
+
+msgid "Filled On"
+msgstr "Ausgefüllt am"
+
+msgid "Filter ERPNext contacts"
+msgstr "ERPNext-Kontakte filtern"
+
+msgid "Find contact"
+msgstr "Kontakt suchen"
+
+msgid "Finish signing"
+msgstr "Unterschrift abschließen"
+
+msgid "Fixed email (optional)"
+msgstr "Feste E-Mail (optional)"
+
+msgid "Fixed name (optional)"
+msgstr "Fester Name (optional)"
+
+msgid "Font"
+msgstr "Schriftart"
+
+msgid "Font Family"
+msgstr "Schriftfamilie"
+
+msgid "Font Size"
+msgstr "Schriftgröße"
+
+msgid "Font family"
+msgstr "Schriftfamilie"
+
+msgid "Font size"
+msgstr "Schriftgröße"
+
+msgid "For example, Sales Order"
+msgstr "Zum Beispiel Auftrag"
+
+#, python-brace-format
+msgid "For example, {0}"
+msgstr "Zum Beispiel {0}"
+
+msgid "From Email Account"
+msgstr "Von E-Mail-Konto"
+
+msgid "From Name"
+msgstr "Von Name"
+
+msgid "From email"
+msgstr "Von E-Mail"
+
+msgid "From name"
+msgstr "Absendername"
+
+msgid "Full name"
+msgstr "Vollständiger Name"
+
+msgid "Generated"
+msgstr "Erstellt"
+
+msgid "Give this document a title."
+msgstr "Geben Sie diesem Dokument einen Titel."
+
+msgid "Handwritten"
+msgstr "Handschriftlich"
+
+msgid "Hash"
+msgstr "Hash"
+
+msgid "Heading"
+msgstr "Überschrift"
+
+#, python-brace-format
+msgid "Heading {0}"
+msgstr "Überschrift {0}"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "Height (%)"
+msgstr "Höhe (%)"
+
+msgid "I have reviewed this document and agree to sign it electronically."
+msgstr "Ich habe dieses Dokument geprüft und bin damit einverstanden, es elektronisch zu unterschreiben."
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "In Progress"
+msgstr "In Arbeit"
+
+msgid "In progress"
+msgstr "In Arbeit"
+
+msgid "Initial"
+msgstr "Paraphe"
+
+msgid "Ink"
+msgstr "Tinte"
+
+msgid "Insert column right"
+msgstr "Spalte rechts einfügen"
+
+msgid "Insert row below"
+msgstr "Zeile darunter einfügen"
+
+msgid "Insert variable"
+msgstr "Variable einfügen"
+
+#, python-brace-format
+msgid "Insert variable in {0}"
+msgstr "Variable in {0} einfügen"
+
+msgid "Integrity"
+msgstr "Integrität"
+
+msgid "Invalid field values."
+msgstr "Ungültige Feldwerte."
+
+msgid "Invalid signing link."
+msgstr "Ungültiger Unterschriftslink."
+
+msgid "Invalid signing request."
+msgstr "Ungültige Unterschriftsanfrage."
+
+msgid "Invitation"
+msgstr "Einladung"
+
+msgid "Invitation attachments"
+msgstr "Einladungsanhänge"
+
+msgid "Invitation email body"
+msgstr "Text der Einladungs-E-Mail"
+
+msgid "Invitation email template"
+msgstr "Vorlage der Einladungs-E-Mail"
+
+msgid "Invitations and reminders use your Frappe outgoing email account."
+msgstr "Einladungen und Erinnerungen nutzen Ihr ausgehendes E-Mail-Konto von Frappe."
+
+msgid "Ip Address"
+msgstr "IP-Adresse"
+
+msgid "Is Current"
+msgstr "Ist aktuell"
+
+msgid "It is not your turn to sign yet. You will be notified when ready."
+msgstr "Sie sind noch nicht mit dem Unterschreiben an der Reihe. Sie werden benachrichtigt, sobald es so weit ist."
+
+msgid "Italic"
+msgstr "Kursiv"
+
+msgid "Label"
+msgstr "Beschriftung"
+
+msgid "Last Activity"
+msgstr "Letzte Aktivität"
+
+msgid "Last Reminder On"
+msgstr "Letzte Erinnerung am"
+
+msgid "Last updated"
+msgstr "Zuletzt aktualisiert"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Left (%)"
+msgstr "Links (%)"
+
+msgid "Lifecycle"
+msgstr "Lebenszyklus"
+
+msgid "Light appearance"
+msgstr "Helles Erscheinungsbild"
+
+msgid "Line spacing"
+msgstr "Zeilenabstand"
+
+msgid "Link to an ERPNext record"
+msgstr "Mit einem ERPNext-Datensatz verknüpfen"
+
+msgid "Loading activity…"
+msgstr "Aktivität wird geladen…"
+
+msgid "Loading contacts…"
+msgstr "Kontakte werden geladen…"
+
+msgid "Loading document…"
+msgstr "Dokument wird geladen…"
+
+msgid "Loading your workspace…"
+msgstr "Ihr Arbeitsbereich wird geladen…"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "Local design preview · fictional documents · no email is sent"
+msgstr "Lokale Design-Vorschau · fiktive Dokumente · es wird keine E-Mail gesendet"
+
+msgid "Local preview"
+msgstr "Lokale Vorschau"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Main navigation"
+msgstr "Hauptnavigation"
+
+msgid "Manage email"
+msgstr "E-Mail verwalten"
+
+msgid "Manage email templates in Desk"
+msgstr "E-Mail-Vorlagen im Desk verwalten"
+
+msgid "Manage organizations"
+msgstr "Organisationen verwalten"
+
+msgid "Manage sender identities, reminder intervals, expiry defaults and organization settings."
+msgstr "Verwalten Sie Absenderidentitäten, Erinnerungsintervalle, Ablauf-Standards und Organisationseinstellungen."
+
+msgid "Manual Email"
+msgstr "Manuelle E-Mail"
+
+msgid "Manual Name"
+msgstr "Manueller Name"
+
+msgid "Map From Field"
+msgstr "Zuordnen aus Feld"
+
+msgid "Margin"
+msgstr "Außenabstand"
+
+msgid "Max Length"
+msgstr "Maximale Länge"
+
+msgid "Message"
+msgstr "Nachricht"
+
+msgid "Meta"
+msgstr "Meta"
+
+msgid "Metadata Json"
+msgstr "Metadaten (JSON)"
+
+msgid "Move PDF up"
+msgstr "PDF nach oben verschieben"
+
+msgid "Move block"
+msgstr "Block verschieben"
+
+msgid "Move block down"
+msgstr "Block nach unten verschieben"
+
+msgid "Move block up"
+msgstr "Block nach oben verschieben"
+
+msgid "Move page down"
+msgstr "Seite nach unten verschieben"
+
+msgid "Move page up"
+msgstr "Seite nach oben verschieben"
+
+msgid "NS Audit Log"
+msgstr "NS Audit Log"
+
+msgid "NS Envelope"
+msgstr "NS Envelope"
+
+msgid "NS Envelope Field"
+msgstr "NS Envelope Field"
+
+msgid "NS Envelope Signer"
+msgstr "NS Envelope Signer"
+
+msgid "NS Notification"
+msgstr "NS Notification"
+
+msgid "NS Organization"
+msgstr "NS Organization"
+
+msgid "NS Settings"
+msgstr "NS Settings"
+
+msgid "NS Signature"
+msgstr "NS Signature"
+
+msgid "NS Signer Role"
+msgstr "NS Signer Role"
+
+msgid "NS Signing Session"
+msgstr "NS Signing Session"
+
+msgid "NS Template"
+msgstr "NS Template"
+
+msgid "NS Template Field"
+msgstr "NS Template Field"
+
+msgid "NS Template Version"
+msgstr "NS Template Version"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Name Field"
+msgstr "Namensfeld"
+
+msgid "Name and email are copied into this recipient for review. Later contact changes won’t change the document."
+msgstr "Name und E-Mail werden zur Prüfung in diesen Empfänger kopiert. Spätere Änderungen am Kontakt ändern das Dokument nicht."
+
+msgid "Name field"
+msgstr "Namensfeld"
+
+msgid "Needs setup"
+msgstr "Einrichtung nötig"
+
+msgid "Needs to sign"
+msgstr "Muss unterschreiben"
+
+msgid "Nesscale Sign"
+msgstr "Nesscale Sign"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "New Document"
+msgstr "Neues Dokument"
+
+msgid "New Template"
+msgstr "Neue Vorlage"
+
+msgid "New document"
+msgstr "Neues Dokument"
+
+msgid "New tab"
+msgstr "Neuer Tab"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "Next PDF page"
+msgstr "Nächste PDF-Seite"
+
+msgid "Next page"
+msgstr "Nächste Seite"
+
+msgid "Next required field"
+msgstr "Nächstes Pflichtfeld"
+
+msgid "No completed documents in this period."
+msgstr "Keine abgeschlossenen Dokumente in diesem Zeitraum."
+
+msgid "No email address"
+msgstr "Keine E-Mail-Adresse"
+
+msgid "No matching contacts you can access."
+msgstr "Keine passenden Kontakte, auf die Sie zugreifen können."
+
+msgid "No matching contacts."
+msgstr "Keine passenden Kontakte."
+
+msgid "No matching documents"
+msgstr "Keine passenden Dokumente"
+
+msgid "No matching variables"
+msgstr "Keine passenden Variablen"
+
+msgid "No matching variables. Add one in Document variables."
+msgstr "Keine passenden Variablen. Fügen Sie unter „Dokumentvariablen“ eine hinzu."
+
+msgid "None"
+msgstr "Keine"
+
+msgid "Not configured"
+msgstr "Nicht konfiguriert"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Nothing is submitted until you review the document and choose Finish signing."
+msgstr "Es wird nichts übermittelt, bis Sie das Dokument prüfen und „Unterschrift abschließen“ wählen."
+
+msgid "Notification Type"
+msgstr "Benachrichtigungstyp"
+
+msgid "Number"
+msgstr "Zahl"
+
+msgid "Number of days"
+msgstr "Anzahl der Tage"
+
+msgid "Numbered list"
+msgstr "Nummerierte Liste"
+
+msgid "Only PDF files are supported."
+msgstr "Es werden nur PDF-Dateien unterstützt."
+
+msgid "Only draft envelopes can be sent."
+msgstr "Nur Entwurfs-Umschläge können gesendet werden."
+
+msgid "Only email-link authentication is currently supported."
+msgstr "Derzeit wird nur die Authentifizierung per E-Mail-Link unterstützt."
+
+msgid "Only fully signed documents can be completed."
+msgstr "Nur vollständig unterschriebene Dokumente können abgeschlossen werden."
+
+msgid "Open E-Sign ERPNext builds on Nesscale Sign by Nesscale Solutions."
+msgstr "Open E-Sign ERPNext basiert auf Nesscale Sign von Nesscale Solutions."
+
+msgid "Open E-Sign home"
+msgstr "Startseite von Open E-Sign öffnen"
+
+msgid "Open application settings"
+msgstr "Anwendungseinstellungen öffnen"
+
+msgid "Open document"
+msgstr "Dokument öffnen"
+
+msgid "Open in"
+msgstr "Öffnen in"
+
+msgid "Open navigation"
+msgstr "Navigation öffnen"
+
+msgid "Open original PDF"
+msgstr "Original-PDF öffnen"
+
+msgid "Open source"
+msgstr "Open Source"
+
+msgid "Open template settings"
+msgstr "Vorlageneinstellungen öffnen"
+
+#, python-brace-format
+msgid "Open {0}"
+msgstr "{0} öffnen"
+
+msgid "Open-source software"
+msgstr "Open-Source-Software"
+
+msgid "Opened"
+msgstr "Geöffnet"
+
+msgid "Optional"
+msgstr "Optional"
+
+msgid "Options"
+msgstr "Optionen"
+
+msgid "Options (one per line)"
+msgstr "Optionen (eine pro Zeile)"
+
+msgid "Or use a template"
+msgstr "Oder eine Vorlage verwenden"
+
+msgid "Organization"
+msgstr "Organisation"
+
+msgid "Organization Name"
+msgstr "Organisationsname"
+
+msgid "Organizations & reminder policies"
+msgstr "Organisationen und Erinnerungsrichtlinien"
+
+msgid "Original document SHA-256"
+msgstr "SHA-256 des Originaldokuments"
+
+msgid "Original fingerprint recorded at send time."
+msgstr "Originaler Fingerabdruck, beim Senden erfasst."
+
+msgid "Os"
+msgstr "Betriebssystem"
+
+msgid "PDF preview"
+msgstr "PDF-Vorschau"
+
+msgid "PDF processing"
+msgstr "PDF-Verarbeitung"
+
+msgid "PDF seal"
+msgstr "PDF-Siegel"
+
+msgid "PDF sealing"
+msgstr "PDF-Siegelung"
+
+msgid "PDF · up to 10 files · 15 MB total · 100 pages"
+msgstr "PDF · bis zu 10 Dateien · insgesamt 15 MB · 100 Seiten"
+
+msgid "PDF · up to 15 MB · 100 pages"
+msgstr "PDF · bis zu 15 MB · 100 Seiten"
+
+msgid "PNG or JPG, up to 2 MB"
+msgstr "PNG oder JPG, bis zu 2 MB"
+
+msgid "Padding"
+msgstr "Innenabstand"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Page Count"
+msgstr "Seitenanzahl"
+
+msgid "Page break"
+msgstr "Seitenumbruch"
+
+#, python-brace-format
+msgid "Page {0}"
+msgstr "Seite {0}"
+
+#, python-brace-format
+msgid "Page {0} is full. Move a block to a new page before saving."
+msgstr "Seite {0} ist voll. Verschieben Sie vor dem Speichern einen Block auf eine neue Seite."
+
+#, python-brace-format
+msgid "Page {0} of {1}"
+msgstr "Seite {0} von {1}"
+
+#, python-brace-format
+msgid "Page {0} · Optional"
+msgstr "Seite {0} · Optional"
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Paragraph"
+msgstr "Absatz"
+
+msgid "Parallel"
+msgstr "Parallel"
+
+msgid "Pdf File"
+msgstr "PDF-Datei"
+
+msgid "Pending"
+msgstr "Ausstehend"
+
+msgid "Placeholder"
+msgstr "Platzhalter"
+
+msgid "Please agree to sign electronically."
+msgstr "Bitte stimmen Sie der elektronischen Unterschrift zu."
+
+#, python-brace-format
+msgid "Please complete all required fields: {0}"
+msgstr "Bitte füllen Sie alle Pflichtfelder aus: {0}"
+
+msgid "Please review the document before signing."
+msgstr "Bitte prüfen Sie das Dokument vor dem Unterschreiben."
+
+msgid "Policies"
+msgstr "Richtlinien"
+
+msgid "Pos X"
+msgstr "Position X"
+
+msgid "Pos Y"
+msgstr "Position Y"
+
+msgid "Position"
+msgstr "Position"
+
+msgid "Powered by Open E-Sign ERPNext"
+msgstr "Bereitgestellt von Open E-Sign ERPNext"
+
+msgid "Prefill this field from the reference document."
+msgstr "Dieses Feld aus dem Referenzdokument vorausfüllen."
+
+msgid "Prefilled value"
+msgstr "Vorausgefüllter Wert"
+
+msgid "Prev Hash"
+msgstr "Vorheriger Hash"
+
+msgid "Preview PDF"
+msgstr "PDF-Vorschau"
+
+msgid "Preview filled variables"
+msgstr "Vorschau mit ausgefüllten Variablen"
+
+msgid "Previous PDF page"
+msgstr "Vorherige PDF-Seite"
+
+msgid "Previous page"
+msgstr "Vorherige Seite"
+
+msgid "Primary"
+msgstr "Primär"
+
+msgid "Primary contact"
+msgstr "Hauptkontakt"
+
+msgid "Primary contact email"
+msgstr "E-Mail des Hauptkontakts"
+
+msgid "Primary contact name"
+msgstr "Name des Hauptkontakts"
+
+msgid "Processing error"
+msgstr "Verarbeitungsfehler"
+
+msgid "Progress"
+msgstr "Fortschritt"
+
+msgid "Properties"
+msgstr "Eigenschaften"
+
+msgid "Public Base Url"
+msgstr "Öffentliche Basis-URL"
+
+msgid "Radio"
+msgstr "Optionsfeld"
+
+msgid "Read Only"
+msgstr "Schreibgeschützt"
+
+msgid "Read only"
+msgstr "Schreibgeschützt"
+
+msgid "Ready for your first signature"
+msgstr "Bereit für Ihre erste Unterschrift"
+
+msgid "Ready to finish"
+msgstr "Bereit zum Abschließen"
+
+msgid "Reason (optional)"
+msgstr "Grund (optional)"
+
+msgid "Reason for voiding"
+msgstr "Grund für die Ungültigerklärung"
+
+msgid "Reassign fields belonging to a removed recipient before sending."
+msgstr "Weisen Sie Felder eines entfernten Empfängers vor dem Senden neu zu."
+
+msgid "Reassign or remove this recipient’s fields before removing them."
+msgstr "Weisen Sie die Felder dieses Empfängers neu zu oder entfernen Sie sie, bevor Sie den Empfänger entfernen."
+
+msgid "Recipient"
+msgstr "Empfänger"
+
+msgid "Recipient mappings below read from this ERP record. Save these rules with the reusable template."
+msgstr "Die folgenden Empfängerzuordnungen lesen aus diesem ERP-Datensatz. Speichern Sie diese Regeln mit der wiederverwendbaren Vorlage."
+
+#, python-brace-format
+msgid "Recipient {0}"
+msgstr "Empfänger {0}"
+
+msgid "Recipients"
+msgstr "Empfänger"
+
+msgid "Red"
+msgstr "Rot"
+
+msgid "Redirect after signing"
+msgstr "Weiterleitung nach dem Unterschreiben"
+
+msgid "Redo"
+msgstr "Wiederholen"
+
+msgid "Reference DocType"
+msgstr "Referenz-DocType"
+
+msgid "Reference number"
+msgstr "Referenznummer"
+
+msgid "Reload"
+msgstr "Neu laden"
+
+msgid "Reminded"
+msgstr "Erinnert"
+
+msgid "Reminder"
+msgstr "Erinnerung"
+
+msgid "Reminder Count"
+msgstr "Anzahl der Erinnerungen"
+
+msgid "Reminder Enabled"
+msgstr "Erinnerung aktiviert"
+
+msgid "Reminder Interval Days"
+msgstr "Erinnerungsintervall (Tage)"
+
+msgid "Reminder Max Count"
+msgstr "Maximale Anzahl der Erinnerungen"
+
+msgid "Reminder queued"
+msgstr "Erinnerung in Warteschlange"
+
+msgid "Reminders"
+msgstr "Erinnerungen"
+
+#, python-brace-format
+msgid "Remove recipient {0}"
+msgstr "Empfänger {0} entfernen"
+
+#, python-brace-format
+msgid "Remove {0}"
+msgstr "{0} entfernen"
+
+#, python-brace-format
+msgid "Reorder recipient {0}"
+msgstr "Empfänger {0} neu anordnen"
+
+msgid "Repeat Group"
+msgstr "Wiederholungsgruppe"
+
+msgid "Repeat on all pages"
+msgstr "Auf allen Seiten wiederholen"
+
+msgid "Replace PDF"
+msgstr "PDF ersetzen"
+
+msgid "Require All Fields"
+msgstr "Alle Felder erforderlich"
+
+msgid "Required"
+msgstr "Erforderlich"
+
+msgid "Requires permission to create Frappe Email Templates."
+msgstr "Erfordert die Berechtigung, Frappe-E-Mail-Vorlagen zu erstellen."
+
+msgid "Retry completion"
+msgstr "Abschluss wiederholen"
+
+msgid "Review and finish"
+msgstr "Prüfen und abschließen"
+
+msgid "Review document"
+msgstr "Dokument prüfen"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Role Key"
+msgstr "Rollenschlüssel"
+
+msgid "Role Label"
+msgstr "Rollenbezeichnung"
+
+msgid "Role name"
+msgstr "Rollenname"
+
+msgid "Roles Snapshot"
+msgstr "Rollen-Snapshot"
+
+msgid "Routing Type"
+msgstr "Routing-Typ"
+
+#, python-brace-format
+msgid "Row {0} column {1}"
+msgstr "Zeile {0}, Spalte {1}"
+
+msgid "Same tab"
+msgstr "Gleicher Tab"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Save and publish template"
+msgstr "Vorlage speichern und veröffentlichen"
+
+msgid "Save as reusable template"
+msgstr "Als wiederverwendbare Vorlage speichern"
+
+msgid "Save draft"
+msgstr "Entwurf speichern"
+
+msgid "Save email template"
+msgstr "E-Mail-Vorlage speichern"
+
+msgid "Save wording as a template"
+msgstr "Formulierung als Vorlage speichern"
+
+msgid "Saved"
+msgstr "Gespeichert"
+
+msgid "Saving signature…"
+msgstr "Unterschrift wird gespeichert…"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Search contacts…"
+msgstr "Kontakte suchen…"
+
+msgid "Search documents"
+msgstr "Dokumente suchen"
+
+msgid "Search templates"
+msgstr "Vorlagen suchen"
+
+msgid "Search variables"
+msgstr "Variablen suchen"
+
+msgid "Search your contacts"
+msgstr "Ihre Kontakte durchsuchen"
+
+msgid "Select a Reference DocType for auto-creation."
+msgstr "Wählen Sie für die automatische Erstellung einen Referenz-DocType aus."
+
+msgid "Select a block or field to adjust its properties."
+msgstr "Wählen Sie einen Block oder ein Feld aus, um dessen Eigenschaften anzupassen."
+
+msgid "Select a contact"
+msgstr "Kontakt auswählen"
+
+msgid "Select an image"
+msgstr "Bild auswählen"
+
+msgid "Send automatically when recipients are resolved"
+msgstr "Automatisch senden, sobald die Empfänger ermittelt sind"
+
+msgid "Send for signature"
+msgstr "Zur Unterschrift senden"
+
+msgid "Send reminder"
+msgstr "Erinnerung senden"
+
+msgid "Sender"
+msgstr "Absender"
+
+msgid "Sender & Email"
+msgstr "Absender und E-Mail"
+
+msgid "Sender Email"
+msgstr "Absender-E-Mail"
+
+msgid "Sender Name"
+msgstr "Absendername"
+
+msgid "Sent"
+msgstr "Gesendet"
+
+msgid "Sent On"
+msgstr "Gesendet am"
+
+msgid "Sent by"
+msgstr "Gesendet von"
+
+msgid "Sequential"
+msgstr "Nacheinander"
+
+msgid "Set signing order"
+msgstr "Unterschriftsreihenfolge festlegen"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Setup guide"
+msgstr "Einrichtungsanleitung"
+
+msgid "Signature"
+msgstr "Unterschrift"
+
+msgid "Signature Image"
+msgstr "Unterschriftsbild"
+
+msgid "Signature Type"
+msgstr "Unterschriftstyp"
+
+msgid "Signature image"
+msgstr "Unterschriftsbild"
+
+msgid "Signature preview; choose Type signature for keyboard entry"
+msgstr "Unterschriftsvorschau; wählen Sie „Unterschrift tippen“ für die Eingabe per Tastatur"
+
+msgid "Signed"
+msgstr "Unterschrieben"
+
+msgid "Signed On"
+msgstr "Unterschrieben am"
+
+msgid "Signed PDF"
+msgstr "Unterschriebenes PDF"
+
+msgid "Signed Pdf"
+msgstr "Unterschriebenes PDF"
+
+msgid "Signed copies and completion records stay with your documents."
+msgstr "Unterschriebene Kopien und Abschlussnachweise bleiben bei Ihren Dokumenten."
+
+msgid "Signer"
+msgstr "Unterzeichner"
+
+msgid "Signer Email"
+msgstr "E-Mail des Unterzeichners"
+
+msgid "Signer Name"
+msgstr "Name des Unterzeichners"
+
+msgid "Signer Role"
+msgstr "Unterzeichnerrolle"
+
+msgid "Signer Roles"
+msgstr "Unterzeichnerrollen"
+
+msgid "Signer has already signed."
+msgstr "Der Unterzeichner hat bereits unterschrieben."
+
+msgid "Signer not found."
+msgstr "Unterzeichner nicht gefunden."
+
+msgid "Signers"
+msgstr "Unterzeichner"
+
+msgid "Signing Brand Name"
+msgstr "Markenname für die Unterschrift"
+
+msgid "Signing Order"
+msgstr "Unterschriftsreihenfolge"
+
+msgid "Signing Session"
+msgstr "Unterschriftssitzung"
+
+#, python-brace-format
+msgid "Signing as {0}"
+msgstr "Unterschrift als {0}"
+
+msgid "Signing page message"
+msgstr "Nachricht auf der Unterschriftsseite"
+
+msgid "Signing works without a seal, but the PDFs are not cryptographically signed."
+msgstr "Das Unterschreiben funktioniert auch ohne Siegel, aber die PDFs sind nicht kryptografisch signiert."
+
+msgid "Simple"
+msgstr "Einfach"
+
+msgid "Snapshot"
+msgstr "Snapshot"
+
+msgid "Source & documentation"
+msgstr "Quellcode und Dokumentation"
+
+msgid "Source Pdf"
+msgstr "Quell-PDF"
+
+msgid "Stamp"
+msgstr "Stempel"
+
+msgid "Start signing"
+msgstr "Unterschrift starten"
+
+msgid "Start with a document you use again and again."
+msgstr "Beginnen Sie mit einem Dokument, das Sie immer wieder verwenden."
+
+msgid "Started On"
+msgstr "Gestartet am"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Strikethrough"
+msgstr "Durchgestrichen"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Subject"
+msgstr "Betreff"
+
+msgid "Submit"
+msgstr "Buchen"
+
+msgid "Support Email"
+msgstr "Support-E-Mail"
+
+msgid "Supporting files sent to every invited signer. These are separate from the document they sign."
+msgstr "Begleitdateien, die an jeden eingeladenen Unterzeichner gesendet werden. Sie sind getrennt vom Dokument, das unterschrieben wird."
+
+msgid "Table"
+msgstr "Tabelle"
+
+msgid "Tables support up to 100 rows."
+msgstr "Tabellen unterstützen bis zu 100 Zeilen."
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "Target value"
+msgstr "Zielwert"
+
+msgid "Template"
+msgstr "Vorlage"
+
+msgid "Template Version"
+msgstr "Vorlagenversion"
+
+msgid "Template has no PDF document."
+msgstr "Die Vorlage enthält kein PDF-Dokument."
+
+msgid "Template name"
+msgstr "Vorlagenname"
+
+msgid "Template rules & ERP automation"
+msgstr "Vorlagenregeln und ERP-Automatisierung"
+
+msgid "Templates"
+msgstr "Vorlagen"
+
+msgid "Templates & ERP automation"
+msgstr "Vorlagen und ERP-Automatisierung"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text color"
+msgstr "Textfarbe"
+
+msgid "Text formatting"
+msgstr "Textformatierung"
+
+msgid "Text style"
+msgstr "Textstil"
+
+msgid "That variable already exists."
+msgstr "Diese Variable existiert bereits."
+
+msgid "The original document has changed. Completion was stopped."
+msgstr "Das Originaldokument wurde geändert. Der Abschluss wurde gestoppt."
+
+msgid "The request failed. Please try again."
+msgstr "Die Anfrage ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+
+msgid "The secure signing link is always added. Mail uses your configured Frappe sending account."
+msgstr "Der sichere Unterschriftslink wird immer hinzugefügt. Die E-Mail nutzt Ihr konfiguriertes Frappe-Sendekonto."
+
+msgid "The server could not respond. Please try again."
+msgstr "Der Server konnte nicht antworten. Bitte versuchen Sie es erneut."
+
+msgid "This PDF could not be displayed. Reload to try again."
+msgstr "Dieses PDF konnte nicht angezeigt werden. Laden Sie die Seite neu und versuchen Sie es erneut."
+
+msgid "This contact is already a recipient."
+msgstr "Dieser Kontakt ist bereits Empfänger."
+
+msgid "This contact needs an email address before they can sign."
+msgstr "Dieser Kontakt braucht eine E-Mail-Adresse, bevor er unterschreiben kann."
+
+#, python-brace-format
+msgid "This document is {0} and can no longer be signed."
+msgstr "Dieses Dokument ist {0} und kann nicht mehr unterschrieben werden."
+
+msgid "This image could not be opened. Choose another PNG or JPG."
+msgstr "Dieses Bild konnte nicht geöffnet werden. Wählen Sie ein anderes PNG oder JPG."
+
+msgid "This signing link has expired."
+msgstr "Dieser Unterschriftslink ist abgelaufen."
+
+msgid "This signing link is invalid or has expired."
+msgstr "Dieser Unterschriftslink ist ungültig oder abgelaufen."
+
+msgid "This signing link is no longer available."
+msgstr "Dieser Unterschriftslink ist nicht mehr verfügbar."
+
+msgid "This signing request has expired."
+msgstr "Diese Unterschriftsanfrage ist abgelaufen."
+
+msgid "Timestamp"
+msgstr "Zeitstempel"
+
+msgid "Timestamps"
+msgstr "Zeitstempel"
+
+msgid "Timezone"
+msgstr "Zeitzone"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Token"
+msgstr "Token"
+
+msgid "Top (%)"
+msgstr "Oben (%)"
+
+msgid "Total documents"
+msgstr "Dokumente insgesamt"
+
+msgid "Tracking"
+msgstr "Nachverfolgung"
+
+msgid "Trigger"
+msgstr "Auslöser"
+
+msgid "Try another title or clear your filters."
+msgstr "Versuchen Sie einen anderen Titel oder setzen Sie Ihre Filter zurück."
+
+msgid "Try signing"
+msgstr "Unterschreiben ausprobieren"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Type signature"
+msgstr "Unterschrift tippen"
+
+msgid "Typed Text"
+msgstr "Getippter Text"
+
+msgid "Underline"
+msgstr "Unterstrichen"
+
+msgid "Undo"
+msgstr "Rückgängig"
+
+msgid "Unsupported signature type."
+msgstr "Nicht unterstützter Unterschriftstyp."
+
+msgid "Untitled Document"
+msgstr "Unbenanntes Dokument"
+
+msgid "Untitled Template"
+msgstr "Unbenannte Vorlage"
+
+msgid "Up to 5 files · 10 MB total"
+msgstr "Bis zu 5 Dateien · insgesamt 10 MB"
+
+msgid "Upload"
+msgstr "Hochladen"
+
+msgid "Upload a PDF"
+msgstr "PDF hochladen"
+
+msgid "Upload a PDF or build a document to continue."
+msgstr "Laden Sie ein PDF hoch oder erstellen Sie ein Dokument, um fortzufahren."
+
+msgid "Upload an existing PDF"
+msgstr "Vorhandenes PDF hochladen"
+
+msgid "Upload an existing PDF and choose who needs to sign."
+msgstr "Laden Sie ein vorhandenes PDF hoch und wählen Sie, wer unterschreiben muss."
+
+msgid "Upload and rearrange files for this document."
+msgstr "Dateien für dieses Dokument hochladen und neu anordnen."
+
+msgid "Upload failed. Please try again."
+msgstr "Der Upload ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+
+msgid "Upload files"
+msgstr "Dateien hochladen"
+
+msgid "Upload signature"
+msgstr "Unterschrift hochladen"
+
+msgid "Uploading…"
+msgstr "Wird hochgeladen…"
+
+msgid "Use a name starting with a letter, with letters, numbers or underscores."
+msgstr "Verwenden Sie einen Namen, der mit einem Buchstaben beginnt und Buchstaben, Ziffern oder Unterstriche enthält."
+
+msgid "User Agent"
+msgstr "User-Agent"
+
+msgid "Validation"
+msgstr "Validierung"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Value Change"
+msgstr "Wertänderung"
+
+#, python-brace-format
+msgid "Variables for {0}"
+msgstr "Variablen für {0}"
+
+msgid "Version Count"
+msgstr "Anzahl der Versionen"
+
+msgid "Version No"
+msgstr "Versionsnr."
+
+msgid "View source"
+msgstr "Quellcode ansehen"
+
+msgid "Viewed"
+msgstr "Angesehen"
+
+msgid "Viewed On"
+msgstr "Angesehen am"
+
+msgid "Void Reason"
+msgstr "Grund der Ungültigerklärung"
+
+msgid "Void document"
+msgstr "Dokument für ungültig erklären"
+
+msgid "Voided"
+msgstr "Für ungültig erklärt"
+
+msgid "Voided On"
+msgstr "Für ungültig erklärt am"
+
+msgid "Waiting for others"
+msgstr "Warten auf andere"
+
+msgid "Watch Field"
+msgstr "Überwachtes Feld"
+
+msgid "We’re preparing the final document."
+msgstr "Wir bereiten das endgültige Dokument vor."
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Width (%)"
+msgstr "Breite (%)"
+
+msgid "Workspace"
+msgstr "Arbeitsbereich"
+
+msgid "Workspace settings"
+msgstr "Einstellungen des Arbeitsbereichs"
+
+msgid "Write your invitation"
+msgstr "Schreiben Sie Ihre Einladung"
+
+msgid "You declined this document. The sender will be notified."
+msgstr "Sie haben dieses Dokument abgelehnt. Der Absender wird benachrichtigt."
+
+msgid "You have already signed this document."
+msgstr "Sie haben dieses Dokument bereits unterschrieben."
+
+msgid "You have declined this document."
+msgstr "Sie haben dieses Dokument abgelehnt."
+
+msgid "Your adopted signature"
+msgstr "Ihre übernommene Unterschrift"
+
+msgid "Your completed copy will be available after everyone signs."
+msgstr "Ihre fertige Kopie steht bereit, sobald alle unterschrieben haben."
+
+msgid "Your details"
+msgstr "Ihre Angaben"
+
+msgid "Your full name"
+msgstr "Ihr vollständiger Name"
+
+msgid "Your reusable documents belong here"
+msgstr "Hier liegen Ihre wiederverwendbaren Dokumente"
+
+msgid "Your signature is saved."
+msgstr "Ihre Unterschrift wurde gespeichert."
+
+msgid "Your workspace"
+msgstr "Ihr Arbeitsbereich"
+
+msgid "You’ll be notified when it’s your turn to sign."
+msgstr "Sie werden benachrichtigt, wenn Sie mit dem Unterschreiben an der Reihe sind."
+
+msgid "You’ll receive a copy when everyone has signed."
+msgstr "Sie erhalten eine Kopie, sobald alle unterschrieben haben."
+
+msgid "custom"
+msgstr "benutzerdefiniert"
+
+msgid "for ERPNext"
+msgstr "für ERPNext"
+
+msgid "template"
+msgstr "Vorlage"
+
+#, python-brace-format
+msgid "{0} completed"
+msgstr "{0} abgeschlossen"
+
+#, python-brace-format
+msgid "{0} documents"
+msgstr "{0} Dokumente"
+
+#, python-brace-format
+msgid "{0} drafts"
+msgstr "{0} Entwürfe"
+
+#, python-brace-format
+msgid "{0} has shared a document with you"
+msgstr "{0} hat ein Dokument mit Ihnen geteilt"
+
+#, python-brace-format
+msgid "{0} of {1} required fields complete"
+msgstr "{0} von {1} Pflichtfeldern ausgefüllt"
+
+#, python-brace-format
+msgid "{0} required fields remaining"
+msgstr "{0} Pflichtfelder verbleibend"
+
+#, python-brace-format
+msgid "{0} signing"
+msgstr "{0} unterschreibt"
+
+#, python-brace-format
+msgid "{0} templates"
+msgstr "{0} Vorlagen"
+
+#, python-brace-format
+msgid "{0} waiting for signatures"
+msgstr "{0} warten auf Unterschriften"
+

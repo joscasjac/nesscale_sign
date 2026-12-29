@@ -53,7 +53,9 @@ class NotificationService:
 		)
 		# The invitation must retain its signer-specific link even with custom wording.
 		body += (
-			'<p><a href="' + frappe.utils.escape_html(ctx["sign_url"]) + '">Review and sign document</a></p>'
+			'<p style="max-width:520px;margin:16px auto;"><a style="color:#b93c00;font-weight:600;" href="'
+			+ frappe.utils.escape_html(ctx["sign_url"])
+			+ '">Review and sign document</a></p>'
 		)
 		self._dispatch(signer.signer_email, subject, body, "Invitation", signer.signer_email)
 

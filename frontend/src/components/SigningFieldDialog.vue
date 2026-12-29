@@ -1,6 +1,7 @@
 <script setup>
 import { ref, watch, nextTick } from "vue";
 import SignaturePad from "./SignaturePad.vue";
+import EditorButton from "./EditorButton.vue";
 const props = defineProps({
 	field: Object,
 	value: [String, Number, Boolean],
@@ -53,7 +54,6 @@ function save() {
 		<form v-if="field" @submit.prevent="save">
 			<div class="dialog-heading">
 				<div>
-					<p>{{ __("Page {0}", [field.page]) }} · {{ field.required ? __("Required") : __("Optional") }}</p>
 					<h2 id="field-dialog-title">
 						{{
 							signatureTypes.includes(field.field_type)
@@ -61,15 +61,9 @@ function save() {
 								: field.label || __(field.field_type)
 						}}
 					</h2>
+					<p>{{ __("Page {0}", [field.page]) }} · {{ field.required ? __("Required") : __("Optional") }}</p>
 				</div>
-				<button
-					type="button"
-					class="text-button"
-					:aria-label="__('Close field editor')"
-					@click="$emit('close')"
-				>
-					{{ __("Close") }}
-				</button>
+				<EditorButton :label="__('Close field editor')" icon="X" @click="$emit('close')" />
 			</div>
 			<template v-if="signatureTypes.includes(field.field_type)">
 				<p>

@@ -1,0 +1,2782 @@
+[
+ {
+  "en": "1 required field remaining",
+  "de": "1 Pflichtfeld verbleibend"
+ },
+ {
+  "en": "A certificate-based PDF seal was applied. Validate its certificate trust in your PDF reader.",
+  "de": "Ein zertifikatsbasiertes PDF-Siegel wurde angebracht. Prüfen Sie die Vertrauenswürdigkeit des Zertifikats in Ihrem PDF-Reader."
+ },
+ {
+  "en": "A clear record, at every step.",
+  "de": "Eine lückenlose Dokumentation, bei jedem Schritt."
+ },
+ {
+  "en": "A copy is ready for your records.",
+  "de": "Eine Kopie für Ihre Unterlagen liegt bereit."
+ },
+ {
+  "en": "A dependable setup for every document you send.",
+  "de": "Eine zuverlässige Grundlage für jedes Dokument, das Sie versenden."
+ },
+ {
+  "en": "A document can contain at most 500 fields.",
+  "de": "Ein Dokument kann höchstens 500 Felder enthalten."
+ },
+ {
+  "en": "A PDF file is required.",
+  "de": "Eine PDF-Datei ist erforderlich."
+ },
+ {
+  "en": "A short note about this document",
+  "de": "Eine kurze Notiz zu diesem Dokument"
+ },
+ {
+  "en": "A visible signature is required.",
+  "de": "Eine sichtbare Unterschrift ist erforderlich."
+ },
+ {
+  "en": "Access Count",
+  "de": "Anzahl der Zugriffe"
+ },
+ {
+  "en": "Action",
+  "de": "Aktion"
+ },
+ {
+  "en": "Active",
+  "de": "Aktiv"
+ },
+ {
+  "en": "Active templates",
+  "de": "Aktive Vorlagen"
+ },
+ {
+  "en": "Activity",
+  "de": "Aktivität"
+ },
+ {
+  "en": "Activity overview",
+  "de": "Aktivitätsübersicht"
+ },
+ {
+  "en": "Add a document",
+  "de": "Dokument hinzufügen"
+ },
+ {
+  "en": "Add an element",
+  "de": "Element hinzufügen"
+ },
+ {
+  "en": "Add at least one signer before sending.",
+  "de": "Fügen Sie vor dem Senden mindestens einen Unterzeichner hinzu."
+ },
+ {
+  "en": "Add at least one signer role before publishing.",
+  "de": "Fügen Sie vor dem Veröffentlichen mindestens eine Unterzeichnerrolle hinzu."
+ },
+ {
+  "en": "Add attachment",
+  "de": "Anhang hinzufügen"
+ },
+ {
+  "en": "Add contact",
+  "de": "Kontakt hinzufügen"
+ },
+ {
+  "en": "Add new contact",
+  "de": "Neuen Kontakt hinzufügen"
+ },
+ {
+  "en": "Add page",
+  "de": "Seite hinzufügen"
+ },
+ {
+  "en": "Add recipient",
+  "de": "Empfänger hinzufügen"
+ },
+ {
+  "en": "Add signing fields to your own document",
+  "de": "Unterschriftsfelder zu Ihrem eigenen Dokument hinzufügen"
+ },
+ {
+  "en": "Add text to your document.",
+  "de": "Fügen Sie Ihrem Dokument Text hinzu."
+ },
+ {
+  "en": "Add variable",
+  "de": "Variable hinzufügen"
+ },
+ {
+  "en": "Adopt signature & continue",
+  "de": "Unterschrift übernehmen und fortfahren"
+ },
+ {
+  "en": "Adopt your signature",
+  "de": "Ihre Unterschrift übernehmen"
+ },
+ {
+  "en": "Agent",
+  "de": "Agent"
+ },
+ {
+  "en": "AGPL-3.0 · Full source for this fork is publicly available.",
+  "de": "AGPL-3.0 · Der vollständige Quellcode dieses Forks ist öffentlich verfügbar."
+ },
+ {
+  "en": "Align center",
+  "de": "Zentriert"
+ },
+ {
+  "en": "Align left",
+  "de": "Linksbündig"
+ },
+ {
+  "en": "Align right",
+  "de": "Rechtsbündig"
+ },
+ {
+  "en": "Alignment",
+  "de": "Ausrichtung"
+ },
+ {
+  "en": "All documents",
+  "de": "Alle Dokumente"
+ },
+ {
+  "en": "All recipients can sign at the same time.",
+  "de": "Alle Empfänger können gleichzeitig unterschreiben."
+ },
+ {
+  "en": "All required fields are complete. Confirm your consent to finish signing.",
+  "de": "Alle Pflichtfelder sind ausgefüllt. Bestätigen Sie Ihre Einwilligung, um die Unterschrift abzuschließen."
+ },
+ {
+  "en": "All required fields are complete. Review the document, then confirm your consent to finish.",
+  "de": "Alle Pflichtfelder sind ausgefüllt. Prüfen Sie das Dokument und bestätigen Sie dann Ihre Einwilligung zum Abschließen."
+ },
+ {
+  "en": "All signatures received. Preparing the completed PDF…",
+  "de": "Alle Unterschriften sind eingegangen. Das fertige PDF wird vorbereitet…"
+ },
+ {
+  "en": "All signed. You’re done.",
+  "de": "Alles unterschrieben. Sie sind fertig."
+ },
+ {
+  "en": "All templates",
+  "de": "Alle Vorlagen"
+ },
+ {
+  "en": "An editable revision is ready. Previous signing links are inactive; send again when ready.",
+  "de": "Eine bearbeitbare Überarbeitung liegt bereit. Frühere Unterschriftslinks sind inaktiv; senden Sie das Dokument erneut, wenn Sie bereit sind."
+ },
+ {
+  "en": "Application settings",
+  "de": "Anwendungseinstellungen"
+ },
+ {
+  "en": "Apply & continue",
+  "de": "Anwenden und fortfahren"
+ },
+ {
+  "en": "Apply a certificate-based seal to completed PDFs and completion records.",
+  "de": "Ein zertifikatsbasiertes Siegel auf fertige PDFs und Abschlussnachweise anbringen."
+ },
+ {
+  "en": "Archive",
+  "de": "Archivieren"
+ },
+ {
+  "en": "Archived",
+  "de": "Archiviert"
+ },
+ {
+  "en": "Assign every signing field to a recipient before sending.",
+  "de": "Weisen Sie vor dem Senden jedes Unterschriftsfeld einem Empfänger zu."
+ },
+ {
+  "en": "Attachment",
+  "de": "Anhang"
+ },
+ {
+  "en": "Attachment upload failed.",
+  "de": "Das Hochladen des Anhangs ist fehlgeschlagen."
+ },
+ {
+  "en": "Attachments",
+  "de": "Anhänge"
+ },
+ {
+  "en": "Audit integrity check failed. Completion was stopped.",
+  "de": "Die Integritätsprüfung des Prüfprotokolls ist fehlgeschlagen. Der Abschluss wurde gestoppt."
+ },
+ {
+  "en": "Audit Log entries are immutable and cannot be modified.",
+  "de": "Einträge im Prüfprotokoll sind unveränderlich und können nicht geändert werden."
+ },
+ {
+  "en": "Audit Log entries cannot be deleted.",
+  "de": "Einträge im Prüfprotokoll können nicht gelöscht werden."
+ },
+ {
+  "en": "Auth Method",
+  "de": "Authentifizierungsmethode"
+ },
+ {
+  "en": "Auto Creation",
+  "de": "Automatische Erstellung"
+ },
+ {
+  "en": "Auto-creation requires a normal DocType (not a child table or single).",
+  "de": "Die automatische Erstellung erfordert einen normalen DocType (keine untergeordnete Tabelle und kein Single)."
+ },
+ {
+  "en": "Auto-send when ready",
+  "de": "Automatisch senden, sobald bereit"
+ },
+ {
+  "en": "Automatically create an envelope from a document event.",
+  "de": "Automatisch einen Umschlag aus einem Dokumentereignis erstellen."
+ },
+ {
+  "en": "Automation",
+  "de": "Automatisierung"
+ },
+ {
+  "en": "Awaiting me",
+  "de": "Warten auf mich"
+ },
+ {
+  "en": "Awaiting my signature",
+  "de": "Warten auf meine Unterschrift"
+ },
+ {
+  "en": "Back",
+  "de": "Zurück"
+ },
+ {
+  "en": "Back to document",
+  "de": "Zurück zum Dokument"
+ },
+ {
+  "en": "Back to editor",
+  "de": "Zurück zum Editor"
+ },
+ {
+  "en": "Back to ERPNext",
+  "de": "Zurück zu ERPNext"
+ },
+ {
+  "en": "Background color",
+  "de": "Hintergrundfarbe"
+ },
+ {
+  "en": "Black",
+  "de": "Schwarz"
+ },
+ {
+  "en": "Black & white",
+  "de": "Schwarzweiß"
+ },
+ {
+  "en": "Block margin",
+  "de": "Blockaußenabstand"
+ },
+ {
+  "en": "Block padding",
+  "de": "Blockinnenabstand"
+ },
+ {
+  "en": "Blocks",
+  "de": "Blöcke"
+ },
+ {
+  "en": "Blue",
+  "de": "Blau"
+ },
+ {
+  "en": "Bold",
+  "de": "Fett"
+ },
+ {
+  "en": "Brand Color",
+  "de": "Markenfarbe"
+ },
+ {
+  "en": "Browser",
+  "de": "Browser"
+ },
+ {
+  "en": "Build a proposal or contract from scratch",
+  "de": "Ein Angebot oder einen Vertrag von Grund auf erstellen"
+ },
+ {
+  "en": "Bulleted list",
+  "de": "Aufzählung"
+ },
+ {
+  "en": "Cancel",
+  "de": "Abbrechen"
+ },
+ {
+  "en": "Cannot publish a template without a PDF.",
+  "de": "Eine Vorlage ohne PDF kann nicht veröffentlicht werden."
+ },
+ {
+  "en": "Center",
+  "de": "Zentriert"
+ },
+ {
+  "en": "Certificate configured; trust is determined by the validating PDF reader.",
+  "de": "Zertifikat konfiguriert; die Vertrauenswürdigkeit wird vom prüfenden PDF-Reader festgestellt."
+ },
+ {
+  "en": "Certificate Pdf",
+  "de": "Zertifikats-PDF"
+ },
+ {
+  "en": "Certificate-based PDF sealing is not configured.",
+  "de": "Zertifikatsbasierte PDF-Siegelung ist nicht konfiguriert."
+ },
+ {
+  "en": "Change recipient {0}",
+  "de": "Empfänger {0} ändern"
+ },
+ {
+  "en": "Changed field",
+  "de": "Geändertes Feld"
+ },
+ {
+  "en": "Changes To (optional)",
+  "de": "Änderungen an (optional)"
+ },
+ {
+  "en": "Channel",
+  "de": "Kanal"
+ },
+ {
+  "en": "Checkbox",
+  "de": "Kontrollkästchen"
+ },
+ {
+  "en": "Choose a PDF smaller than 15 MB.",
+  "de": "Wählen Sie ein PDF mit weniger als 15 MB."
+ },
+ {
+  "en": "Choose a PNG or JPG smaller than 2 MB.",
+  "de": "Wählen Sie ein PNG oder JPG mit weniger als 2 MB."
+ },
+ {
+  "en": "Choose a template",
+  "de": "Vorlage auswählen"
+ },
+ {
+  "en": "Choose an existing reference document and its document type.",
+  "de": "Wählen Sie ein vorhandenes Referenzdokument und dessen Dokumenttyp."
+ },
+ {
+  "en": "Choose an option",
+  "de": "Option auswählen"
+ },
+ {
+  "en": "Choose at most five files, totaling 10 MB or less.",
+  "de": "Wählen Sie höchstens fünf Dateien mit insgesamt höchstens 10 MB."
+ },
+ {
+  "en": "Choose how your signature will appear. It will be applied to your signature, initial and stamp fields when you finish signing.",
+  "de": "Wählen Sie, wie Ihre Unterschrift erscheinen soll. Sie wird auf Ihre Unterschrifts-, Paraphen- und Stempelfelder angewendet, wenn Sie die Unterschrift abschließen."
+ },
+ {
+  "en": "Choose PDF files",
+  "de": "PDF-Dateien auswählen"
+ },
+ {
+  "en": "Choose primary contact",
+  "de": "Hauptkontakt auswählen"
+ },
+ {
+  "en": "Choose recipient",
+  "de": "Empfänger auswählen"
+ },
+ {
+  "en": "Choose up to 10 PDFs totaling 15 MB or less.",
+  "de": "Wählen Sie bis zu 10 PDFs mit insgesamt höchstens 15 MB."
+ },
+ {
+  "en": "Choose…",
+  "de": "Auswählen…"
+ },
+ {
+  "en": "Classic",
+  "de": "Klassisch"
+ },
+ {
+  "en": "Clear search",
+  "de": "Suche löschen"
+ },
+ {
+  "en": "Clear signature",
+  "de": "Unterschrift löschen"
+ },
+ {
+  "en": "Click a highlighted field on the document, or start here. We’ll guide you through each required field.",
+  "de": "Klicken Sie auf ein hervorgehobenes Feld im Dokument oder beginnen Sie hier. Wir führen Sie durch jedes Pflichtfeld."
+ },
+ {
+  "en": "Click or drag files here to upload",
+  "de": "Zum Hochladen Dateien hier anklicken oder hierher ziehen"
+ },
+ {
+  "en": "Click to sign",
+  "de": "Zum Unterschreiben klicken"
+ },
+ {
+  "en": "Close",
+  "de": "Schließen"
+ },
+ {
+  "en": "Close contact form",
+  "de": "Kontaktformular schließen"
+ },
+ {
+  "en": "Close field editor",
+  "de": "Feldeditor schließen"
+ },
+ {
+  "en": "Close field properties",
+  "de": "Feldeigenschaften schließen"
+ },
+ {
+  "en": "Close navigation",
+  "de": "Navigation schließen"
+ },
+ {
+  "en": "Close properties",
+  "de": "Eigenschaften schließen"
+ },
+ {
+  "en": "Close upload",
+  "de": "Upload schließen"
+ },
+ {
+  "en": "Color",
+  "de": "Farbe"
+ },
+ {
+  "en": "Column 1",
+  "de": "Spalte 1"
+ },
+ {
+  "en": "Column 2",
+  "de": "Spalte 2"
+ },
+ {
+  "en": "Company",
+  "de": "Unternehmen"
+ },
+ {
+  "en": "Complete {0}",
+  "de": "{0} abschließen"
+ },
+ {
+  "en": "Completed",
+  "de": "Abgeschlossen"
+ },
+ {
+  "en": "Completed document SHA-256",
+  "de": "SHA-256 des fertigen Dokuments"
+ },
+ {
+  "en": "Completed documents",
+  "de": "Abgeschlossene Dokumente"
+ },
+ {
+  "en": "Completed On",
+  "de": "Abgeschlossen am"
+ },
+ {
+  "en": "Completion certificate",
+  "de": "Abschlusszertifikat"
+ },
+ {
+  "en": "Completion queued",
+  "de": "Abschluss in Warteschlange"
+ },
+ {
+  "en": "Completion rate",
+  "de": "Abschlussquote"
+ },
+ {
+  "en": "Completion record",
+  "de": "Abschlussnachweis"
+ },
+ {
+  "en": "Completion URL",
+  "de": "Abschluss-URL"
+ },
+ {
+  "en": "Completion URL Target",
+  "de": "Ziel der Abschluss-URL"
+ },
+ {
+  "en": "Completions in the last 30 days",
+  "de": "Abschlüsse in den letzten 30 Tagen"
+ },
+ {
+  "en": "Config",
+  "de": "Konfiguration"
+ },
+ {
+  "en": "Configure document triggers, field mappings and email templates in Desk.",
+  "de": "Konfigurieren Sie Dokumentauslöser, Feldzuordnungen und E-Mail-Vorlagen im Desk."
+ },
+ {
+  "en": "Configured",
+  "de": "Konfiguriert"
+ },
+ {
+  "en": "Configured sender name",
+  "de": "Konfigurierter Absendername"
+ },
+ {
+  "en": "Confirm decline",
+  "de": "Ablehnung bestätigen"
+ },
+ {
+  "en": "Confirm void",
+  "de": "Ungültigmachen bestätigen"
+ },
+ {
+  "en": "Consent text",
+  "de": "Einwilligungstext"
+ },
+ {
+  "en": "Consent version",
+  "de": "Einwilligungsversion"
+ },
+ {
+  "en": "Contact name",
+  "de": "Kontaktname"
+ },
+ {
+  "en": "Continue",
+  "de": "Weiter"
+ },
+ {
+  "en": "Copy {0}",
+  "de": "{0} kopieren"
+ },
+ {
+  "en": "Could not copy. Select the variable name to copy it manually.",
+  "de": "Kopieren nicht möglich. Markieren Sie den Variablennamen, um ihn manuell zu kopieren."
+ },
+ {
+  "en": "Country",
+  "de": "Land"
+ },
+ {
+  "en": "Create a document",
+  "de": "Dokument erstellen"
+ },
+ {
+  "en": "Create a document or upload a PDF, then add fields first.",
+  "de": "Erstellen Sie ein Dokument oder laden Sie ein PDF hoch und fügen Sie dann zuerst Felder hinzu."
+ },
+ {
+  "en": "Create a template",
+  "de": "Vorlage erstellen"
+ },
+ {
+  "en": "Create an ERPNext contact and add them to this document.",
+  "de": "Einen ERPNext-Kontakt erstellen und ihn diesem Dokument hinzufügen."
+ },
+ {
+  "en": "Create and select",
+  "de": "Erstellen und auswählen"
+ },
+ {
+  "en": "Create automatically from ERP records",
+  "de": "Automatisch aus ERP-Datensätzen erstellen"
+ },
+ {
+  "en": "Create template",
+  "de": "Vorlage erstellen"
+ },
+ {
+  "en": "Created",
+  "de": "Erstellt"
+ },
+ {
+  "en": "Created date",
+  "de": "Erstellungsdatum"
+ },
+ {
+  "en": "Creating…",
+  "de": "Wird erstellt…"
+ },
+ {
+  "en": "Current Order",
+  "de": "Aktuelle Reihenfolge"
+ },
+ {
+  "en": "Current Version",
+  "de": "Aktuelle Version"
+ },
+ {
+  "en": "Custom",
+  "de": "Benutzerdefiniert"
+ },
+ {
+  "en": "custom",
+  "de": "benutzerdefiniert"
+ },
+ {
+  "en": "Custom URL",
+  "de": "Benutzerdefinierte URL"
+ },
+ {
+  "en": "Dark appearance",
+  "de": "Dunkles Erscheinungsbild"
+ },
+ {
+  "en": "Date",
+  "de": "Datum"
+ },
+ {
+  "en": "Date Field",
+  "de": "Datumsfeld"
+ },
+ {
+  "en": "Date field",
+  "de": "Datumsfeld"
+ },
+ {
+  "en": "Date Signed",
+  "de": "Unterschrieben am"
+ },
+ {
+  "en": "Days",
+  "de": "Tage"
+ },
+ {
+  "en": "Days After",
+  "de": "Tage danach"
+ },
+ {
+  "en": "Days Before",
+  "de": "Tage davor"
+ },
+ {
+  "en": "Decline Reason",
+  "de": "Ablehnungsgrund"
+ },
+ {
+  "en": "Decline to sign",
+  "de": "Unterschrift ablehnen"
+ },
+ {
+  "en": "Declined",
+  "de": "Abgelehnt"
+ },
+ {
+  "en": "Declined On",
+  "de": "Abgelehnt am"
+ },
+ {
+  "en": "Default expiry (days)",
+  "de": "Standardablauf (Tage)"
+ },
+ {
+  "en": "Default Expiry Days",
+  "de": "Standard-Ablauftage"
+ },
+ {
+  "en": "Default invitation",
+  "de": "Standardeinladung"
+ },
+ {
+  "en": "Default Organization",
+  "de": "Standardorganisation"
+ },
+ {
+  "en": "Default organization, support address, sender address and public signing URL.",
+  "de": "Standardorganisation, Support-Adresse, Absenderadresse und öffentliche Unterschrifts-URL."
+ },
+ {
+  "en": "Default Sender Email",
+  "de": "Standard-Absender-E-Mail"
+ },
+ {
+  "en": "Default Sender Name",
+  "de": "Standard-Absendername"
+ },
+ {
+  "en": "Default sending account",
+  "de": "Standard-Sendekonto"
+ },
+ {
+  "en": "Default Value",
+  "de": "Standardwert"
+ },
+ {
+  "en": "Delete block",
+  "de": "Block löschen"
+ },
+ {
+  "en": "Delete field",
+  "de": "Feld löschen"
+ },
+ {
+  "en": "Delete page",
+  "de": "Seite löschen"
+ },
+ {
+  "en": "Delete selected column",
+  "de": "Ausgewählte Spalte löschen"
+ },
+ {
+  "en": "Delete selected row",
+  "de": "Ausgewählte Zeile löschen"
+ },
+ {
+  "en": "Demo workspace",
+  "de": "Demo-Arbeitsbereich"
+ },
+ {
+  "en": "Description",
+  "de": "Beschreibung"
+ },
+ {
+  "en": "Detail",
+  "de": "Detail"
+ },
+ {
+  "en": "Details",
+  "de": "Details"
+ },
+ {
+  "en": "Device",
+  "de": "Gerät"
+ },
+ {
+  "en": "Disabled",
+  "de": "Deaktiviert"
+ },
+ {
+  "en": "Divider",
+  "de": "Trennlinie"
+ },
+ {
+  "en": "Document",
+  "de": "Dokument"
+ },
+ {
+  "en": "Document builder",
+  "de": "Dokument-Builder"
+ },
+ {
+  "en": "Document image",
+  "de": "Dokumentbild"
+ },
+ {
+  "en": "Document integrity",
+  "de": "Dokumentintegrität"
+ },
+ {
+  "en": "Document name",
+  "de": "Dokumentname"
+ },
+ {
+  "en": "Document page",
+  "de": "Dokumentseite"
+ },
+ {
+  "en": "Document page text",
+  "de": "Text der Dokumentseite"
+ },
+ {
+  "en": "Document preview",
+  "de": "Dokumentvorschau"
+ },
+ {
+  "en": "Document sent",
+  "de": "Dokument gesendet"
+ },
+ {
+  "en": "Document settings",
+  "de": "Dokumenteinstellungen"
+ },
+ {
+  "en": "Document signing",
+  "de": "Dokumente unterschreiben"
+ },
+ {
+  "en": "Document source",
+  "de": "Dokumentquelle"
+ },
+ {
+  "en": "Document status",
+  "de": "Dokumentstatus"
+ },
+ {
+  "en": "Document title",
+  "de": "Dokumenttitel"
+ },
+ {
+  "en": "Document variables",
+  "de": "Dokumentvariablen"
+ },
+ {
+  "en": "Document voided",
+  "de": "Dokument für ungültig erklärt"
+ },
+ {
+  "en": "Documents",
+  "de": "Dokumente"
+ },
+ {
+  "en": "Download PDF",
+  "de": "PDF herunterladen"
+ },
+ {
+  "en": "Downloaded",
+  "de": "Heruntergeladen"
+ },
+ {
+  "en": "Draft",
+  "de": "Entwurf"
+ },
+ {
+  "en": "Draft saved",
+  "de": "Entwurf gespeichert"
+ },
+ {
+  "en": "Drafts",
+  "de": "Entwürfe"
+ },
+ {
+  "en": "Drag recipients to change the order.",
+  "de": "Ziehen Sie Empfänger, um die Reihenfolge zu ändern."
+ },
+ {
+  "en": "Draw",
+  "de": "Zeichnen"
+ },
+ {
+  "en": "Draw signature",
+  "de": "Unterschrift zeichnen"
+ },
+ {
+  "en": "Drop a block here, or choose one from the left.",
+  "de": "Ziehen Sie einen Block hierher oder wählen Sie links einen aus."
+ },
+ {
+  "en": "Dropdown",
+  "de": "Dropdown"
+ },
+ {
+  "en": "Duplicate",
+  "de": "Duplizieren"
+ },
+ {
+  "en": "Duplicate block",
+  "de": "Block duplizieren"
+ },
+ {
+  "en": "Duplicate field",
+  "de": "Feld duplizieren"
+ },
+ {
+  "en": "Each recipient signs after the previous person completes their action.",
+  "de": "Jeder Empfänger unterschreibt, nachdem die vorherige Person ihre Aktion abgeschlossen hat."
+ },
+ {
+  "en": "Each signer must have a unique email address.",
+  "de": "Jeder Unterzeichner braucht eine eindeutige E-Mail-Adresse."
+ },
+ {
+  "en": "Edit",
+  "de": "Bearbeiten"
+ },
+ {
+  "en": "Edit document",
+  "de": "Dokument bearbeiten"
+ },
+ {
+  "en": "Edit email templates",
+  "de": "E-Mail-Vorlagen bearbeiten"
+ },
+ {
+  "en": "Edit the invitations, reminders and completion emails used by the signing workflow.",
+  "de": "Bearbeiten Sie die Einladungen, Erinnerungen und Abschluss-E-Mails, die im Unterschriftsablauf verwendet werden."
+ },
+ {
+  "en": "Edit unsigned document",
+  "de": "Nicht unterschriebenes Dokument bearbeiten"
+ },
+ {
+  "en": "Edit {0}",
+  "de": "{0} bearbeiten"
+ },
+ {
+  "en": "Email",
+  "de": "E-Mail"
+ },
+ {
+  "en": "Email body",
+  "de": "E-Mail-Text"
+ },
+ {
+  "en": "Email Defaults",
+  "de": "E-Mail-Standards"
+ },
+ {
+  "en": "Email delivery",
+  "de": "E-Mail-Zustellung"
+ },
+ {
+  "en": "Email Field",
+  "de": "E-Mail-Feld"
+ },
+ {
+  "en": "Email field",
+  "de": "E-Mail-Feld"
+ },
+ {
+  "en": "Email Footer",
+  "de": "E-Mail-Fußzeile"
+ },
+ {
+  "en": "Email Message",
+  "de": "E-Mail-Nachricht"
+ },
+ {
+  "en": "Email Queue",
+  "de": "E-Mail-Warteschlange"
+ },
+ {
+  "en": "Email Subject",
+  "de": "E-Mail-Betreff"
+ },
+ {
+  "en": "Email subject",
+  "de": "E-Mail-Betreff"
+ },
+ {
+  "en": "Email template",
+  "de": "E-Mail-Vorlage"
+ },
+ {
+  "en": "Email templates",
+  "de": "E-Mail-Vorlagen"
+ },
+ {
+  "en": "Email Wording Mode",
+  "de": "Modus der E-Mail-Formulierung"
+ },
+ {
+  "en": "Enforce Audit Chain",
+  "de": "Prüfkette erzwingen"
+ },
+ {
+  "en": "Enter an email subject",
+  "de": "E-Mail-Betreff eingeben"
+ },
+ {
+  "en": "Envelope",
+  "de": "Umschlag"
+ },
+ {
+  "en": "Envelope is already in a final state.",
+  "de": "Der Umschlag befindet sich bereits in einem Endstatus."
+ },
+ {
+  "en": "ERP field mapping",
+  "de": "ERP-Feldzuordnung"
+ },
+ {
+  "en": "ERPNext contacts",
+  "de": "ERPNext-Kontakte"
+ },
+ {
+  "en": "ERPNext document type (optional)",
+  "de": "ERPNext-Dokumenttyp (optional)"
+ },
+ {
+  "en": "ERPNext Signable Documents, Contracts and NDAs",
+  "de": "Unterschreibbare ERPNext-Dokumente, Verträge und NDAs"
+ },
+ {
+  "en": "ERPNext workspace",
+  "de": "ERPNext-Arbeitsbereich"
+ },
+ {
+  "en": "Error",
+  "de": "Fehler"
+ },
+ {
+  "en": "Event",
+  "de": "Ereignis"
+ },
+ {
+  "en": "Every agreement, from first send to final signature.",
+  "de": "Jede Vereinbarung, vom ersten Versand bis zur letzten Unterschrift."
+ },
+ {
+  "en": "Every signer needs an email address.",
+  "de": "Jeder Unterzeichner braucht eine E-Mail-Adresse."
+ },
+ {
+  "en": "Expired",
+  "de": "Abgelaufen"
+ },
+ {
+  "en": "Expires On",
+  "de": "Läuft ab am"
+ },
+ {
+  "en": "Expires on (optional)",
+  "de": "Läuft ab am (optional)"
+ },
+ {
+  "en": "Expiry Days",
+  "de": "Ablauftage"
+ },
+ {
+  "en": "Failed",
+  "de": "Fehlgeschlagen"
+ },
+ {
+  "en": "Field Filled",
+  "de": "Feld ausgefüllt"
+ },
+ {
+  "en": "Field Key",
+  "de": "Feldschlüssel"
+ },
+ {
+  "en": "Field properties",
+  "de": "Feldeigenschaften"
+ },
+ {
+  "en": "Field repeated across all pages.",
+  "de": "Feld wird auf allen Seiten wiederholt."
+ },
+ {
+  "en": "Field Type",
+  "de": "Feldtyp"
+ },
+ {
+  "en": "Fields sharing this id are repeats of one field across pages.",
+  "de": "Felder mit dieser ID sind Wiederholungen eines Felds über mehrere Seiten."
+ },
+ {
+  "en": "Fields Snapshot",
+  "de": "Feld-Snapshot"
+ },
+ {
+  "en": "Fill from a contact",
+  "de": "Aus einem Kontakt ausfüllen"
+ },
+ {
+  "en": "Fillable fields",
+  "de": "Ausfüllbare Felder"
+ },
+ {
+  "en": "Filled",
+  "de": "Ausgefüllt"
+ },
+ {
+  "en": "Filled On",
+  "de": "Ausgefüllt am"
+ },
+ {
+  "en": "Filter ERPNext contacts",
+  "de": "ERPNext-Kontakte filtern"
+ },
+ {
+  "en": "Find contact",
+  "de": "Kontakt suchen"
+ },
+ {
+  "en": "Finish signing",
+  "de": "Unterschrift abschließen"
+ },
+ {
+  "en": "Fixed email (optional)",
+  "de": "Feste E-Mail (optional)"
+ },
+ {
+  "en": "Fixed name (optional)",
+  "de": "Fester Name (optional)"
+ },
+ {
+  "en": "Font",
+  "de": "Schriftart"
+ },
+ {
+  "en": "Font Family",
+  "de": "Schriftfamilie"
+ },
+ {
+  "en": "Font family",
+  "de": "Schriftfamilie"
+ },
+ {
+  "en": "Font Size",
+  "de": "Schriftgröße"
+ },
+ {
+  "en": "Font size",
+  "de": "Schriftgröße"
+ },
+ {
+  "en": "for ERPNext",
+  "de": "für ERPNext"
+ },
+ {
+  "en": "For example, Sales Order",
+  "de": "Zum Beispiel Auftrag"
+ },
+ {
+  "en": "For example, {0}",
+  "de": "Zum Beispiel {0}"
+ },
+ {
+  "en": "From email",
+  "de": "Von E-Mail"
+ },
+ {
+  "en": "From Email Account",
+  "de": "Von E-Mail-Konto"
+ },
+ {
+  "en": "From Name",
+  "de": "Von Name"
+ },
+ {
+  "en": "From name",
+  "de": "Absendername"
+ },
+ {
+  "en": "Full name",
+  "de": "Vollständiger Name"
+ },
+ {
+  "en": "Generated",
+  "de": "Erstellt"
+ },
+ {
+  "en": "Give this document a title.",
+  "de": "Geben Sie diesem Dokument einen Titel."
+ },
+ {
+  "en": "Handwritten",
+  "de": "Handschriftlich"
+ },
+ {
+  "en": "Hash",
+  "de": "Hash"
+ },
+ {
+  "en": "Heading",
+  "de": "Überschrift"
+ },
+ {
+  "en": "Heading {0}",
+  "de": "Überschrift {0}"
+ },
+ {
+  "en": "Height",
+  "de": "Höhe"
+ },
+ {
+  "en": "Height (%)",
+  "de": "Höhe (%)"
+ },
+ {
+  "en": "I have reviewed this document and agree to sign it electronically.",
+  "de": "Ich habe dieses Dokument geprüft und bin damit einverstanden, es elektronisch zu unterschreiben."
+ },
+ {
+  "en": "Image",
+  "de": "Bild"
+ },
+ {
+  "en": "In Progress",
+  "de": "In Arbeit"
+ },
+ {
+  "en": "In progress",
+  "de": "In Arbeit"
+ },
+ {
+  "en": "Initial",
+  "de": "Paraphe"
+ },
+ {
+  "en": "Ink",
+  "de": "Tinte"
+ },
+ {
+  "en": "Insert column right",
+  "de": "Spalte rechts einfügen"
+ },
+ {
+  "en": "Insert row below",
+  "de": "Zeile darunter einfügen"
+ },
+ {
+  "en": "Insert variable",
+  "de": "Variable einfügen"
+ },
+ {
+  "en": "Insert variable in {0}",
+  "de": "Variable in {0} einfügen"
+ },
+ {
+  "en": "Integrity",
+  "de": "Integrität"
+ },
+ {
+  "en": "Invalid field values.",
+  "de": "Ungültige Feldwerte."
+ },
+ {
+  "en": "Invalid signing link.",
+  "de": "Ungültiger Unterschriftslink."
+ },
+ {
+  "en": "Invalid signing request.",
+  "de": "Ungültige Unterschriftsanfrage."
+ },
+ {
+  "en": "Invitation",
+  "de": "Einladung"
+ },
+ {
+  "en": "Invitation attachments",
+  "de": "Einladungsanhänge"
+ },
+ {
+  "en": "Invitation email body",
+  "de": "Text der Einladungs-E-Mail"
+ },
+ {
+  "en": "Invitation email template",
+  "de": "Vorlage der Einladungs-E-Mail"
+ },
+ {
+  "en": "Invitations and reminders use your Frappe outgoing email account.",
+  "de": "Einladungen und Erinnerungen nutzen Ihr ausgehendes E-Mail-Konto von Frappe."
+ },
+ {
+  "en": "Ip Address",
+  "de": "IP-Adresse"
+ },
+ {
+  "en": "Is Current",
+  "de": "Ist aktuell"
+ },
+ {
+  "en": "It is not your turn to sign yet. You will be notified when ready.",
+  "de": "Sie sind noch nicht mit dem Unterschreiben an der Reihe. Sie werden benachrichtigt, sobald es so weit ist."
+ },
+ {
+  "en": "Italic",
+  "de": "Kursiv"
+ },
+ {
+  "en": "Label",
+  "de": "Beschriftung"
+ },
+ {
+  "en": "Last Activity",
+  "de": "Letzte Aktivität"
+ },
+ {
+  "en": "Last Reminder On",
+  "de": "Letzte Erinnerung am"
+ },
+ {
+  "en": "Last updated",
+  "de": "Zuletzt aktualisiert"
+ },
+ {
+  "en": "Left",
+  "de": "Links"
+ },
+ {
+  "en": "Left (%)",
+  "de": "Links (%)"
+ },
+ {
+  "en": "Lifecycle",
+  "de": "Lebenszyklus"
+ },
+ {
+  "en": "Light appearance",
+  "de": "Helles Erscheinungsbild"
+ },
+ {
+  "en": "Line spacing",
+  "de": "Zeilenabstand"
+ },
+ {
+  "en": "Link to an ERPNext record",
+  "de": "Mit einem ERPNext-Datensatz verknüpfen"
+ },
+ {
+  "en": "Loading activity…",
+  "de": "Aktivität wird geladen…"
+ },
+ {
+  "en": "Loading contacts…",
+  "de": "Kontakte werden geladen…"
+ },
+ {
+  "en": "Loading document…",
+  "de": "Dokument wird geladen…"
+ },
+ {
+  "en": "Loading your workspace…",
+  "de": "Ihr Arbeitsbereich wird geladen…"
+ },
+ {
+  "en": "Loading…",
+  "de": "Wird geladen…"
+ },
+ {
+  "en": "Local design preview · fictional documents · no email is sent",
+  "de": "Lokale Design-Vorschau · fiktive Dokumente · es wird keine E-Mail gesendet"
+ },
+ {
+  "en": "Local preview",
+  "de": "Lokale Vorschau"
+ },
+ {
+  "en": "Logo",
+  "de": "Logo"
+ },
+ {
+  "en": "Main navigation",
+  "de": "Hauptnavigation"
+ },
+ {
+  "en": "Manage email",
+  "de": "E-Mail verwalten"
+ },
+ {
+  "en": "Manage email templates in Desk",
+  "de": "E-Mail-Vorlagen im Desk verwalten"
+ },
+ {
+  "en": "Manage organizations",
+  "de": "Organisationen verwalten"
+ },
+ {
+  "en": "Manage sender identities, reminder intervals, expiry defaults and organization settings.",
+  "de": "Verwalten Sie Absenderidentitäten, Erinnerungsintervalle, Ablauf-Standards und Organisationseinstellungen."
+ },
+ {
+  "en": "Manual Email",
+  "de": "Manuelle E-Mail"
+ },
+ {
+  "en": "Manual Name",
+  "de": "Manueller Name"
+ },
+ {
+  "en": "Map From Field",
+  "de": "Zuordnen aus Feld"
+ },
+ {
+  "en": "Margin",
+  "de": "Außenabstand"
+ },
+ {
+  "en": "Max Length",
+  "de": "Maximale Länge"
+ },
+ {
+  "en": "Message",
+  "de": "Nachricht"
+ },
+ {
+  "en": "Meta",
+  "de": "Meta"
+ },
+ {
+  "en": "Metadata Json",
+  "de": "Metadaten (JSON)"
+ },
+ {
+  "en": "Move block",
+  "de": "Block verschieben"
+ },
+ {
+  "en": "Move block down",
+  "de": "Block nach unten verschieben"
+ },
+ {
+  "en": "Move block up",
+  "de": "Block nach oben verschieben"
+ },
+ {
+  "en": "Move page down",
+  "de": "Seite nach unten verschieben"
+ },
+ {
+  "en": "Move page up",
+  "de": "Seite nach oben verschieben"
+ },
+ {
+  "en": "Move PDF up",
+  "de": "PDF nach oben verschieben"
+ },
+ {
+  "en": "Name",
+  "de": "Name"
+ },
+ {
+  "en": "Name and email are copied into this recipient for review. Later contact changes won’t change the document.",
+  "de": "Name und E-Mail werden zur Prüfung in diesen Empfänger kopiert. Spätere Änderungen am Kontakt ändern das Dokument nicht."
+ },
+ {
+  "en": "Name Field",
+  "de": "Namensfeld"
+ },
+ {
+  "en": "Name field",
+  "de": "Namensfeld"
+ },
+ {
+  "en": "Needs setup",
+  "de": "Einrichtung nötig"
+ },
+ {
+  "en": "Needs to sign",
+  "de": "Muss unterschreiben"
+ },
+ {
+  "en": "Nesscale Sign",
+  "de": "Nesscale Sign"
+ },
+ {
+  "en": "New",
+  "de": "Neu"
+ },
+ {
+  "en": "New Document",
+  "de": "Neues Dokument"
+ },
+ {
+  "en": "New document",
+  "de": "Neues Dokument"
+ },
+ {
+  "en": "New tab",
+  "de": "Neuer Tab"
+ },
+ {
+  "en": "New Template",
+  "de": "Neue Vorlage"
+ },
+ {
+  "en": "Next",
+  "de": "Weiter"
+ },
+ {
+  "en": "Next page",
+  "de": "Nächste Seite"
+ },
+ {
+  "en": "Next PDF page",
+  "de": "Nächste PDF-Seite"
+ },
+ {
+  "en": "Next required field",
+  "de": "Nächstes Pflichtfeld"
+ },
+ {
+  "en": "No completed documents in this period.",
+  "de": "Keine abgeschlossenen Dokumente in diesem Zeitraum."
+ },
+ {
+  "en": "No email address",
+  "de": "Keine E-Mail-Adresse"
+ },
+ {
+  "en": "No matching contacts you can access.",
+  "de": "Keine passenden Kontakte, auf die Sie zugreifen können."
+ },
+ {
+  "en": "No matching contacts.",
+  "de": "Keine passenden Kontakte."
+ },
+ {
+  "en": "No matching documents",
+  "de": "Keine passenden Dokumente"
+ },
+ {
+  "en": "No matching variables",
+  "de": "Keine passenden Variablen"
+ },
+ {
+  "en": "No matching variables. Add one in Document variables.",
+  "de": "Keine passenden Variablen. Fügen Sie unter „Dokumentvariablen“ eine hinzu."
+ },
+ {
+  "en": "None",
+  "de": "Keine"
+ },
+ {
+  "en": "Not configured",
+  "de": "Nicht konfiguriert"
+ },
+ {
+  "en": "Notes",
+  "de": "Notizen"
+ },
+ {
+  "en": "Nothing is submitted until you review the document and choose Finish signing.",
+  "de": "Es wird nichts übermittelt, bis Sie das Dokument prüfen und „Unterschrift abschließen“ wählen."
+ },
+ {
+  "en": "Notification Type",
+  "de": "Benachrichtigungstyp"
+ },
+ {
+  "en": "NS Audit Log",
+  "de": "NS Audit Log"
+ },
+ {
+  "en": "NS Envelope",
+  "de": "NS Envelope"
+ },
+ {
+  "en": "NS Envelope Field",
+  "de": "NS Envelope Field"
+ },
+ {
+  "en": "NS Envelope Signer",
+  "de": "NS Envelope Signer"
+ },
+ {
+  "en": "NS Notification",
+  "de": "NS Notification"
+ },
+ {
+  "en": "NS Organization",
+  "de": "NS Organization"
+ },
+ {
+  "en": "NS Settings",
+  "de": "NS Settings"
+ },
+ {
+  "en": "NS Signature",
+  "de": "NS Signature"
+ },
+ {
+  "en": "NS Signer Role",
+  "de": "NS Signer Role"
+ },
+ {
+  "en": "NS Signing Session",
+  "de": "NS Signing Session"
+ },
+ {
+  "en": "NS Template",
+  "de": "NS Template"
+ },
+ {
+  "en": "NS Template Field",
+  "de": "NS Template Field"
+ },
+ {
+  "en": "NS Template Version",
+  "de": "NS Template Version"
+ },
+ {
+  "en": "Number",
+  "de": "Zahl"
+ },
+ {
+  "en": "Number of days",
+  "de": "Anzahl der Tage"
+ },
+ {
+  "en": "Numbered list",
+  "de": "Nummerierte Liste"
+ },
+ {
+  "en": "Only draft envelopes can be sent.",
+  "de": "Nur Entwurfs-Umschläge können gesendet werden."
+ },
+ {
+  "en": "Only email-link authentication is currently supported.",
+  "de": "Derzeit wird nur die Authentifizierung per E-Mail-Link unterstützt."
+ },
+ {
+  "en": "Only fully signed documents can be completed.",
+  "de": "Nur vollständig unterschriebene Dokumente können abgeschlossen werden."
+ },
+ {
+  "en": "Only PDF files are supported.",
+  "de": "Es werden nur PDF-Dateien unterstützt."
+ },
+ {
+  "en": "Open application settings",
+  "de": "Anwendungseinstellungen öffnen"
+ },
+ {
+  "en": "Open document",
+  "de": "Dokument öffnen"
+ },
+ {
+  "en": "Open E-Sign ERPNext builds on Nesscale Sign by Nesscale Solutions.",
+  "de": "Open E-Sign ERPNext basiert auf Nesscale Sign von Nesscale Solutions."
+ },
+ {
+  "en": "Open E-Sign home",
+  "de": "Startseite von Open E-Sign öffnen"
+ },
+ {
+  "en": "Open in",
+  "de": "Öffnen in"
+ },
+ {
+  "en": "Open navigation",
+  "de": "Navigation öffnen"
+ },
+ {
+  "en": "Open original PDF",
+  "de": "Original-PDF öffnen"
+ },
+ {
+  "en": "Open source",
+  "de": "Open Source"
+ },
+ {
+  "en": "Open template settings",
+  "de": "Vorlageneinstellungen öffnen"
+ },
+ {
+  "en": "Open {0}",
+  "de": "{0} öffnen"
+ },
+ {
+  "en": "Open-source software",
+  "de": "Open-Source-Software"
+ },
+ {
+  "en": "Opened",
+  "de": "Geöffnet"
+ },
+ {
+  "en": "Optional",
+  "de": "Optional"
+ },
+ {
+  "en": "Options",
+  "de": "Optionen"
+ },
+ {
+  "en": "Options (one per line)",
+  "de": "Optionen (eine pro Zeile)"
+ },
+ {
+  "en": "Or use a template",
+  "de": "Oder eine Vorlage verwenden"
+ },
+ {
+  "en": "Organization",
+  "de": "Organisation"
+ },
+ {
+  "en": "Organization Name",
+  "de": "Organisationsname"
+ },
+ {
+  "en": "Organizations & reminder policies",
+  "de": "Organisationen und Erinnerungsrichtlinien"
+ },
+ {
+  "en": "Original document SHA-256",
+  "de": "SHA-256 des Originaldokuments"
+ },
+ {
+  "en": "Original fingerprint recorded at send time.",
+  "de": "Originaler Fingerabdruck, beim Senden erfasst."
+ },
+ {
+  "en": "Os",
+  "de": "Betriebssystem"
+ },
+ {
+  "en": "Padding",
+  "de": "Innenabstand"
+ },
+ {
+  "en": "Page",
+  "de": "Seite"
+ },
+ {
+  "en": "Page break",
+  "de": "Seitenumbruch"
+ },
+ {
+  "en": "Page Count",
+  "de": "Seitenanzahl"
+ },
+ {
+  "en": "Page {0}",
+  "de": "Seite {0}"
+ },
+ {
+  "en": "Page {0} is full. Move a block to a new page before saving.",
+  "de": "Seite {0} ist voll. Verschieben Sie vor dem Speichern einen Block auf eine neue Seite."
+ },
+ {
+  "en": "Page {0} of {1}",
+  "de": "Seite {0} von {1}"
+ },
+ {
+  "en": "Page {0} · Optional",
+  "de": "Seite {0} · Optional"
+ },
+ {
+  "en": "Pages",
+  "de": "Seiten"
+ },
+ {
+  "en": "Paragraph",
+  "de": "Absatz"
+ },
+ {
+  "en": "Parallel",
+  "de": "Parallel"
+ },
+ {
+  "en": "Pdf File",
+  "de": "PDF-Datei"
+ },
+ {
+  "en": "PDF preview",
+  "de": "PDF-Vorschau"
+ },
+ {
+  "en": "PDF processing",
+  "de": "PDF-Verarbeitung"
+ },
+ {
+  "en": "PDF seal",
+  "de": "PDF-Siegel"
+ },
+ {
+  "en": "PDF sealing",
+  "de": "PDF-Siegelung"
+ },
+ {
+  "en": "PDF · up to 10 files · 15 MB total · 100 pages",
+  "de": "PDF · bis zu 10 Dateien · insgesamt 15 MB · 100 Seiten"
+ },
+ {
+  "en": "PDF · up to 15 MB · 100 pages",
+  "de": "PDF · bis zu 15 MB · 100 Seiten"
+ },
+ {
+  "en": "Pending",
+  "de": "Ausstehend"
+ },
+ {
+  "en": "Placeholder",
+  "de": "Platzhalter"
+ },
+ {
+  "en": "Please agree to sign electronically.",
+  "de": "Bitte stimmen Sie der elektronischen Unterschrift zu."
+ },
+ {
+  "en": "Please complete all required fields: {0}",
+  "de": "Bitte füllen Sie alle Pflichtfelder aus: {0}"
+ },
+ {
+  "en": "Please review the document before signing.",
+  "de": "Bitte prüfen Sie das Dokument vor dem Unterschreiben."
+ },
+ {
+  "en": "PNG or JPG, up to 2 MB",
+  "de": "PNG oder JPG, bis zu 2 MB"
+ },
+ {
+  "en": "Policies",
+  "de": "Richtlinien"
+ },
+ {
+  "en": "Pos X",
+  "de": "Position X"
+ },
+ {
+  "en": "Pos Y",
+  "de": "Position Y"
+ },
+ {
+  "en": "Position",
+  "de": "Position"
+ },
+ {
+  "en": "Powered by Open E-Sign ERPNext",
+  "de": "Bereitgestellt von Open E-Sign ERPNext"
+ },
+ {
+  "en": "Prefill this field from the reference document.",
+  "de": "Dieses Feld aus dem Referenzdokument vorausfüllen."
+ },
+ {
+  "en": "Prefilled value",
+  "de": "Vorausgefüllter Wert"
+ },
+ {
+  "en": "Prev Hash",
+  "de": "Vorheriger Hash"
+ },
+ {
+  "en": "Preview filled variables",
+  "de": "Vorschau mit ausgefüllten Variablen"
+ },
+ {
+  "en": "Preview PDF",
+  "de": "PDF-Vorschau"
+ },
+ {
+  "en": "Previous page",
+  "de": "Vorherige Seite"
+ },
+ {
+  "en": "Previous PDF page",
+  "de": "Vorherige PDF-Seite"
+ },
+ {
+  "en": "Primary",
+  "de": "Primär"
+ },
+ {
+  "en": "Primary contact",
+  "de": "Hauptkontakt"
+ },
+ {
+  "en": "Primary contact email",
+  "de": "E-Mail des Hauptkontakts"
+ },
+ {
+  "en": "Primary contact name",
+  "de": "Name des Hauptkontakts"
+ },
+ {
+  "en": "Processing error",
+  "de": "Verarbeitungsfehler"
+ },
+ {
+  "en": "Progress",
+  "de": "Fortschritt"
+ },
+ {
+  "en": "Properties",
+  "de": "Eigenschaften"
+ },
+ {
+  "en": "Public Base Url",
+  "de": "Öffentliche Basis-URL"
+ },
+ {
+  "en": "Radio",
+  "de": "Optionsfeld"
+ },
+ {
+  "en": "Read Only",
+  "de": "Schreibgeschützt"
+ },
+ {
+  "en": "Read only",
+  "de": "Schreibgeschützt"
+ },
+ {
+  "en": "Ready for your first signature",
+  "de": "Bereit für Ihre erste Unterschrift"
+ },
+ {
+  "en": "Ready to finish",
+  "de": "Bereit zum Abschließen"
+ },
+ {
+  "en": "Reason (optional)",
+  "de": "Grund (optional)"
+ },
+ {
+  "en": "Reason for voiding",
+  "de": "Grund für die Ungültigerklärung"
+ },
+ {
+  "en": "Reassign fields belonging to a removed recipient before sending.",
+  "de": "Weisen Sie Felder eines entfernten Empfängers vor dem Senden neu zu."
+ },
+ {
+  "en": "Reassign or remove this recipient’s fields before removing them.",
+  "de": "Weisen Sie die Felder dieses Empfängers neu zu oder entfernen Sie sie, bevor Sie den Empfänger entfernen."
+ },
+ {
+  "en": "Recipient",
+  "de": "Empfänger"
+ },
+ {
+  "en": "Recipient mappings below read from this ERP record. Save these rules with the reusable template.",
+  "de": "Die folgenden Empfängerzuordnungen lesen aus diesem ERP-Datensatz. Speichern Sie diese Regeln mit der wiederverwendbaren Vorlage."
+ },
+ {
+  "en": "Recipient {0}",
+  "de": "Empfänger {0}"
+ },
+ {
+  "en": "Recipients",
+  "de": "Empfänger"
+ },
+ {
+  "en": "Red",
+  "de": "Rot"
+ },
+ {
+  "en": "Redirect after signing",
+  "de": "Weiterleitung nach dem Unterschreiben"
+ },
+ {
+  "en": "Redo",
+  "de": "Wiederholen"
+ },
+ {
+  "en": "Reference DocType",
+  "de": "Referenz-DocType"
+ },
+ {
+  "en": "Reference number",
+  "de": "Referenznummer"
+ },
+ {
+  "en": "Reload",
+  "de": "Neu laden"
+ },
+ {
+  "en": "Reminded",
+  "de": "Erinnert"
+ },
+ {
+  "en": "Reminder",
+  "de": "Erinnerung"
+ },
+ {
+  "en": "Reminder Count",
+  "de": "Anzahl der Erinnerungen"
+ },
+ {
+  "en": "Reminder Enabled",
+  "de": "Erinnerung aktiviert"
+ },
+ {
+  "en": "Reminder Interval Days",
+  "de": "Erinnerungsintervall (Tage)"
+ },
+ {
+  "en": "Reminder Max Count",
+  "de": "Maximale Anzahl der Erinnerungen"
+ },
+ {
+  "en": "Reminder queued",
+  "de": "Erinnerung in Warteschlange"
+ },
+ {
+  "en": "Reminders",
+  "de": "Erinnerungen"
+ },
+ {
+  "en": "Remove recipient {0}",
+  "de": "Empfänger {0} entfernen"
+ },
+ {
+  "en": "Remove {0}",
+  "de": "{0} entfernen"
+ },
+ {
+  "en": "Reorder recipient {0}",
+  "de": "Empfänger {0} neu anordnen"
+ },
+ {
+  "en": "Repeat Group",
+  "de": "Wiederholungsgruppe"
+ },
+ {
+  "en": "Repeat on all pages",
+  "de": "Auf allen Seiten wiederholen"
+ },
+ {
+  "en": "Replace PDF",
+  "de": "PDF ersetzen"
+ },
+ {
+  "en": "Require All Fields",
+  "de": "Alle Felder erforderlich"
+ },
+ {
+  "en": "Required",
+  "de": "Erforderlich"
+ },
+ {
+  "en": "Requires permission to create Frappe Email Templates.",
+  "de": "Erfordert die Berechtigung, Frappe-E-Mail-Vorlagen zu erstellen."
+ },
+ {
+  "en": "Retry completion",
+  "de": "Abschluss wiederholen"
+ },
+ {
+  "en": "Review and finish",
+  "de": "Prüfen und abschließen"
+ },
+ {
+  "en": "Review document",
+  "de": "Dokument prüfen"
+ },
+ {
+  "en": "Right",
+  "de": "Rechts"
+ },
+ {
+  "en": "Role Key",
+  "de": "Rollenschlüssel"
+ },
+ {
+  "en": "Role Label",
+  "de": "Rollenbezeichnung"
+ },
+ {
+  "en": "Role name",
+  "de": "Rollenname"
+ },
+ {
+  "en": "Roles Snapshot",
+  "de": "Rollen-Snapshot"
+ },
+ {
+  "en": "Routing Type",
+  "de": "Routing-Typ"
+ },
+ {
+  "en": "Row {0} column {1}",
+  "de": "Zeile {0}, Spalte {1}"
+ },
+ {
+  "en": "Same tab",
+  "de": "Gleicher Tab"
+ },
+ {
+  "en": "Save",
+  "de": "Speichern"
+ },
+ {
+  "en": "Save and publish template",
+  "de": "Vorlage speichern und veröffentlichen"
+ },
+ {
+  "en": "Save as reusable template",
+  "de": "Als wiederverwendbare Vorlage speichern"
+ },
+ {
+  "en": "Save draft",
+  "de": "Entwurf speichern"
+ },
+ {
+  "en": "Save email template",
+  "de": "E-Mail-Vorlage speichern"
+ },
+ {
+  "en": "Save wording as a template",
+  "de": "Formulierung als Vorlage speichern"
+ },
+ {
+  "en": "Saved",
+  "de": "Gespeichert"
+ },
+ {
+  "en": "Saving signature…",
+  "de": "Unterschrift wird gespeichert…"
+ },
+ {
+  "en": "Search",
+  "de": "Suchen"
+ },
+ {
+  "en": "Search contacts…",
+  "de": "Kontakte suchen…"
+ },
+ {
+  "en": "Search documents",
+  "de": "Dokumente suchen"
+ },
+ {
+  "en": "Search templates",
+  "de": "Vorlagen suchen"
+ },
+ {
+  "en": "Search variables",
+  "de": "Variablen suchen"
+ },
+ {
+  "en": "Search your contacts",
+  "de": "Ihre Kontakte durchsuchen"
+ },
+ {
+  "en": "Select a block or field to adjust its properties.",
+  "de": "Wählen Sie einen Block oder ein Feld aus, um dessen Eigenschaften anzupassen."
+ },
+ {
+  "en": "Select a contact",
+  "de": "Kontakt auswählen"
+ },
+ {
+  "en": "Select a Reference DocType for auto-creation.",
+  "de": "Wählen Sie für die automatische Erstellung einen Referenz-DocType aus."
+ },
+ {
+  "en": "Select an image",
+  "de": "Bild auswählen"
+ },
+ {
+  "en": "Send automatically when recipients are resolved",
+  "de": "Automatisch senden, sobald die Empfänger ermittelt sind"
+ },
+ {
+  "en": "Send for signature",
+  "de": "Zur Unterschrift senden"
+ },
+ {
+  "en": "Send reminder",
+  "de": "Erinnerung senden"
+ },
+ {
+  "en": "Sender",
+  "de": "Absender"
+ },
+ {
+  "en": "Sender & Email",
+  "de": "Absender und E-Mail"
+ },
+ {
+  "en": "Sender Email",
+  "de": "Absender-E-Mail"
+ },
+ {
+  "en": "Sender Name",
+  "de": "Absendername"
+ },
+ {
+  "en": "Sent",
+  "de": "Gesendet"
+ },
+ {
+  "en": "Sent by",
+  "de": "Gesendet von"
+ },
+ {
+  "en": "Sent On",
+  "de": "Gesendet am"
+ },
+ {
+  "en": "Sequential",
+  "de": "Nacheinander"
+ },
+ {
+  "en": "Set signing order",
+  "de": "Unterschriftsreihenfolge festlegen"
+ },
+ {
+  "en": "Settings",
+  "de": "Einstellungen"
+ },
+ {
+  "en": "Setup guide",
+  "de": "Einrichtungsanleitung"
+ },
+ {
+  "en": "Signature",
+  "de": "Unterschrift"
+ },
+ {
+  "en": "Signature Image",
+  "de": "Unterschriftsbild"
+ },
+ {
+  "en": "Signature image",
+  "de": "Unterschriftsbild"
+ },
+ {
+  "en": "Signature preview; choose Type signature for keyboard entry",
+  "de": "Unterschriftsvorschau; wählen Sie „Unterschrift tippen“ für die Eingabe per Tastatur"
+ },
+ {
+  "en": "Signature Type",
+  "de": "Unterschriftstyp"
+ },
+ {
+  "en": "Signed",
+  "de": "Unterschrieben"
+ },
+ {
+  "en": "Signed copies and completion records stay with your documents.",
+  "de": "Unterschriebene Kopien und Abschlussnachweise bleiben bei Ihren Dokumenten."
+ },
+ {
+  "en": "Signed On",
+  "de": "Unterschrieben am"
+ },
+ {
+  "en": "Signed PDF",
+  "de": "Unterschriebenes PDF"
+ },
+ {
+  "en": "Signed Pdf",
+  "de": "Unterschriebenes PDF"
+ },
+ {
+  "en": "Signer",
+  "de": "Unterzeichner"
+ },
+ {
+  "en": "Signer Email",
+  "de": "E-Mail des Unterzeichners"
+ },
+ {
+  "en": "Signer has already signed.",
+  "de": "Der Unterzeichner hat bereits unterschrieben."
+ },
+ {
+  "en": "Signer Name",
+  "de": "Name des Unterzeichners"
+ },
+ {
+  "en": "Signer not found.",
+  "de": "Unterzeichner nicht gefunden."
+ },
+ {
+  "en": "Signer Role",
+  "de": "Unterzeichnerrolle"
+ },
+ {
+  "en": "Signer Roles",
+  "de": "Unterzeichnerrollen"
+ },
+ {
+  "en": "Signers",
+  "de": "Unterzeichner"
+ },
+ {
+  "en": "Signing as {0}",
+  "de": "Unterschrift als {0}"
+ },
+ {
+  "en": "Signing Brand Name",
+  "de": "Markenname für die Unterschrift"
+ },
+ {
+  "en": "Signing Order",
+  "de": "Unterschriftsreihenfolge"
+ },
+ {
+  "en": "Signing page message",
+  "de": "Nachricht auf der Unterschriftsseite"
+ },
+ {
+  "en": "Signing Session",
+  "de": "Unterschriftssitzung"
+ },
+ {
+  "en": "Signing works without a seal, but the PDFs are not cryptographically signed.",
+  "de": "Das Unterschreiben funktioniert auch ohne Siegel, aber die PDFs sind nicht kryptografisch signiert."
+ },
+ {
+  "en": "Simple",
+  "de": "Einfach"
+ },
+ {
+  "en": "Snapshot",
+  "de": "Snapshot"
+ },
+ {
+  "en": "Source & documentation",
+  "de": "Quellcode und Dokumentation"
+ },
+ {
+  "en": "Source Pdf",
+  "de": "Quell-PDF"
+ },
+ {
+  "en": "Stamp",
+  "de": "Stempel"
+ },
+ {
+  "en": "Start signing",
+  "de": "Unterschrift starten"
+ },
+ {
+  "en": "Start with a document you use again and again.",
+  "de": "Beginnen Sie mit einem Dokument, das Sie immer wieder verwenden."
+ },
+ {
+  "en": "Started On",
+  "de": "Gestartet am"
+ },
+ {
+  "en": "Status",
+  "de": "Status"
+ },
+ {
+  "en": "Strikethrough",
+  "de": "Durchgestrichen"
+ },
+ {
+  "en": "Style",
+  "de": "Stil"
+ },
+ {
+  "en": "Subject",
+  "de": "Betreff"
+ },
+ {
+  "en": "Submit",
+  "de": "Buchen"
+ },
+ {
+  "en": "Support Email",
+  "de": "Support-E-Mail"
+ },
+ {
+  "en": "Supporting files sent to every invited signer. These are separate from the document they sign.",
+  "de": "Begleitdateien, die an jeden eingeladenen Unterzeichner gesendet werden. Sie sind getrennt vom Dokument, das unterschrieben wird."
+ },
+ {
+  "en": "Table",
+  "de": "Tabelle"
+ },
+ {
+  "en": "Tables support up to 100 rows.",
+  "de": "Tabellen unterstützen bis zu 100 Zeilen."
+ },
+ {
+  "en": "Tags",
+  "de": "Tags"
+ },
+ {
+  "en": "Target value",
+  "de": "Zielwert"
+ },
+ {
+  "en": "Template",
+  "de": "Vorlage"
+ },
+ {
+  "en": "template",
+  "de": "Vorlage"
+ },
+ {
+  "en": "Template has no PDF document.",
+  "de": "Die Vorlage enthält kein PDF-Dokument."
+ },
+ {
+  "en": "Template name",
+  "de": "Vorlagenname"
+ },
+ {
+  "en": "Template rules & ERP automation",
+  "de": "Vorlagenregeln und ERP-Automatisierung"
+ },
+ {
+  "en": "Template Version",
+  "de": "Vorlagenversion"
+ },
+ {
+  "en": "Templates",
+  "de": "Vorlagen"
+ },
+ {
+  "en": "Templates & ERP automation",
+  "de": "Vorlagen und ERP-Automatisierung"
+ },
+ {
+  "en": "Text",
+  "de": "Text"
+ },
+ {
+  "en": "Text color",
+  "de": "Textfarbe"
+ },
+ {
+  "en": "Text formatting",
+  "de": "Textformatierung"
+ },
+ {
+  "en": "Text style",
+  "de": "Textstil"
+ },
+ {
+  "en": "That variable already exists.",
+  "de": "Diese Variable existiert bereits."
+ },
+ {
+  "en": "The original document has changed. Completion was stopped.",
+  "de": "Das Originaldokument wurde geändert. Der Abschluss wurde gestoppt."
+ },
+ {
+  "en": "The request failed. Please try again.",
+  "de": "Die Anfrage ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+ },
+ {
+  "en": "The secure signing link is always added. Mail uses your configured Frappe sending account.",
+  "de": "Der sichere Unterschriftslink wird immer hinzugefügt. Die E-Mail nutzt Ihr konfiguriertes Frappe-Sendekonto."
+ },
+ {
+  "en": "The server could not respond. Please try again.",
+  "de": "Der Server konnte nicht antworten. Bitte versuchen Sie es erneut."
+ },
+ {
+  "en": "This contact is already a recipient.",
+  "de": "Dieser Kontakt ist bereits Empfänger."
+ },
+ {
+  "en": "This contact needs an email address before they can sign.",
+  "de": "Dieser Kontakt braucht eine E-Mail-Adresse, bevor er unterschreiben kann."
+ },
+ {
+  "en": "This document is {0} and can no longer be signed.",
+  "de": "Dieses Dokument ist {0} und kann nicht mehr unterschrieben werden."
+ },
+ {
+  "en": "This image could not be opened. Choose another PNG or JPG.",
+  "de": "Dieses Bild konnte nicht geöffnet werden. Wählen Sie ein anderes PNG oder JPG."
+ },
+ {
+  "en": "This PDF could not be displayed. Reload to try again.",
+  "de": "Dieses PDF konnte nicht angezeigt werden. Laden Sie die Seite neu und versuchen Sie es erneut."
+ },
+ {
+  "en": "This signing link has expired.",
+  "de": "Dieser Unterschriftslink ist abgelaufen."
+ },
+ {
+  "en": "This signing link is invalid or has expired.",
+  "de": "Dieser Unterschriftslink ist ungültig oder abgelaufen."
+ },
+ {
+  "en": "This signing link is no longer available.",
+  "de": "Dieser Unterschriftslink ist nicht mehr verfügbar."
+ },
+ {
+  "en": "This signing request has expired.",
+  "de": "Diese Unterschriftsanfrage ist abgelaufen."
+ },
+ {
+  "en": "Timestamp",
+  "de": "Zeitstempel"
+ },
+ {
+  "en": "Timestamps",
+  "de": "Zeitstempel"
+ },
+ {
+  "en": "Timezone",
+  "de": "Zeitzone"
+ },
+ {
+  "en": "Title",
+  "de": "Titel"
+ },
+ {
+  "en": "Token",
+  "de": "Token"
+ },
+ {
+  "en": "Top (%)",
+  "de": "Oben (%)"
+ },
+ {
+  "en": "Total documents",
+  "de": "Dokumente insgesamt"
+ },
+ {
+  "en": "Tracking",
+  "de": "Nachverfolgung"
+ },
+ {
+  "en": "Trigger",
+  "de": "Auslöser"
+ },
+ {
+  "en": "Try another title or clear your filters.",
+  "de": "Versuchen Sie einen anderen Titel oder setzen Sie Ihre Filter zurück."
+ },
+ {
+  "en": "Try signing",
+  "de": "Unterschreiben ausprobieren"
+ },
+ {
+  "en": "Type",
+  "de": "Typ"
+ },
+ {
+  "en": "Type signature",
+  "de": "Unterschrift tippen"
+ },
+ {
+  "en": "Typed Text",
+  "de": "Getippter Text"
+ },
+ {
+  "en": "Underline",
+  "de": "Unterstrichen"
+ },
+ {
+  "en": "Undo",
+  "de": "Rückgängig"
+ },
+ {
+  "en": "Unsupported signature type.",
+  "de": "Nicht unterstützter Unterschriftstyp."
+ },
+ {
+  "en": "Untitled Document",
+  "de": "Unbenanntes Dokument"
+ },
+ {
+  "en": "Untitled Template",
+  "de": "Unbenannte Vorlage"
+ },
+ {
+  "en": "Up to 5 files · 10 MB total",
+  "de": "Bis zu 5 Dateien · insgesamt 10 MB"
+ },
+ {
+  "en": "Upload",
+  "de": "Hochladen"
+ },
+ {
+  "en": "Upload a PDF",
+  "de": "PDF hochladen"
+ },
+ {
+  "en": "Upload a PDF or build a document to continue.",
+  "de": "Laden Sie ein PDF hoch oder erstellen Sie ein Dokument, um fortzufahren."
+ },
+ {
+  "en": "Upload an existing PDF",
+  "de": "Vorhandenes PDF hochladen"
+ },
+ {
+  "en": "Upload an existing PDF and choose who needs to sign.",
+  "de": "Laden Sie ein vorhandenes PDF hoch und wählen Sie, wer unterschreiben muss."
+ },
+ {
+  "en": "Upload and rearrange files for this document.",
+  "de": "Dateien für dieses Dokument hochladen und neu anordnen."
+ },
+ {
+  "en": "Upload failed. Please try again.",
+  "de": "Der Upload ist fehlgeschlagen. Bitte versuchen Sie es erneut."
+ },
+ {
+  "en": "Upload files",
+  "de": "Dateien hochladen"
+ },
+ {
+  "en": "Upload signature",
+  "de": "Unterschrift hochladen"
+ },
+ {
+  "en": "Uploading…",
+  "de": "Wird hochgeladen…"
+ },
+ {
+  "en": "Use a name starting with a letter, with letters, numbers or underscores.",
+  "de": "Verwenden Sie einen Namen, der mit einem Buchstaben beginnt und Buchstaben, Ziffern oder Unterstriche enthält."
+ },
+ {
+  "en": "User Agent",
+  "de": "User-Agent"
+ },
+ {
+  "en": "Validation",
+  "de": "Validierung"
+ },
+ {
+  "en": "Value",
+  "de": "Wert"
+ },
+ {
+  "en": "Value Change",
+  "de": "Wertänderung"
+ },
+ {
+  "en": "Variables for {0}",
+  "de": "Variablen für {0}"
+ },
+ {
+  "en": "Version Count",
+  "de": "Anzahl der Versionen"
+ },
+ {
+  "en": "Version No",
+  "de": "Versionsnr."
+ },
+ {
+  "en": "View source",
+  "de": "Quellcode ansehen"
+ },
+ {
+  "en": "Viewed",
+  "de": "Angesehen"
+ },
+ {
+  "en": "Viewed On",
+  "de": "Angesehen am"
+ },
+ {
+  "en": "Void document",
+  "de": "Dokument für ungültig erklären"
+ },
+ {
+  "en": "Void Reason",
+  "de": "Grund der Ungültigerklärung"
+ },
+ {
+  "en": "Voided",
+  "de": "Für ungültig erklärt"
+ },
+ {
+  "en": "Voided On",
+  "de": "Für ungültig erklärt am"
+ },
+ {
+  "en": "Waiting for others",
+  "de": "Warten auf andere"
+ },
+ {
+  "en": "Watch Field",
+  "de": "Überwachtes Feld"
+ },
+ {
+  "en": "We’re preparing the final document.",
+  "de": "Wir bereiten das endgültige Dokument vor."
+ },
+ {
+  "en": "Width",
+  "de": "Breite"
+ },
+ {
+  "en": "Width (%)",
+  "de": "Breite (%)"
+ },
+ {
+  "en": "Workspace",
+  "de": "Arbeitsbereich"
+ },
+ {
+  "en": "Workspace settings",
+  "de": "Einstellungen des Arbeitsbereichs"
+ },
+ {
+  "en": "Write your invitation",
+  "de": "Schreiben Sie Ihre Einladung"
+ },
+ {
+  "en": "You declined this document. The sender will be notified.",
+  "de": "Sie haben dieses Dokument abgelehnt. Der Absender wird benachrichtigt."
+ },
+ {
+  "en": "You have already signed this document.",
+  "de": "Sie haben dieses Dokument bereits unterschrieben."
+ },
+ {
+  "en": "You have declined this document.",
+  "de": "Sie haben dieses Dokument abgelehnt."
+ },
+ {
+  "en": "Your adopted signature",
+  "de": "Ihre übernommene Unterschrift"
+ },
+ {
+  "en": "Your completed copy will be available after everyone signs.",
+  "de": "Ihre fertige Kopie steht bereit, sobald alle unterschrieben haben."
+ },
+ {
+  "en": "Your details",
+  "de": "Ihre Angaben"
+ },
+ {
+  "en": "Your full name",
+  "de": "Ihr vollständiger Name"
+ },
+ {
+  "en": "Your reusable documents belong here",
+  "de": "Hier liegen Ihre wiederverwendbaren Dokumente"
+ },
+ {
+  "en": "Your signature is saved.",
+  "de": "Ihre Unterschrift wurde gespeichert."
+ },
+ {
+  "en": "Your workspace",
+  "de": "Ihr Arbeitsbereich"
+ },
+ {
+  "en": "You’ll be notified when it’s your turn to sign.",
+  "de": "Sie werden benachrichtigt, wenn Sie mit dem Unterschreiben an der Reihe sind."
+ },
+ {
+  "en": "You’ll receive a copy when everyone has signed.",
+  "de": "Sie erhalten eine Kopie, sobald alle unterschrieben haben."
+ },
+ {
+  "en": "{0} completed",
+  "de": "{0} abgeschlossen"
+ },
+ {
+  "en": "{0} documents",
+  "de": "{0} Dokumente"
+ },
+ {
+  "en": "{0} drafts",
+  "de": "{0} Entwürfe"
+ },
+ {
+  "en": "{0} has shared a document with you",
+  "de": "{0} hat ein Dokument mit Ihnen geteilt"
+ },
+ {
+  "en": "{0} of {1} required fields complete",
+  "de": "{0} von {1} Pflichtfeldern ausgefüllt"
+ },
+ {
+  "en": "{0} required fields remaining",
+  "de": "{0} Pflichtfelder verbleibend"
+ },
+ {
+  "en": "{0} signing",
+  "de": "{0} unterschreibt"
+ },
+ {
+  "en": "{0} templates",
+  "de": "{0} Vorlagen"
+ },
+ {
+  "en": "{0} waiting for signatures",
+  "de": "{0} warten auf Unterschriften"
+ }
+]

@@ -10,7 +10,7 @@ app_license = "AGPLv3"
 add_to_apps_screen = [
 	{
 		"name": "nesscale_sign",
-		"logo": "/assets/nesscale_sign/images/logo.svg",
+		"logo": "/assets/nesscale_sign/images/logo.svg?v=21",
 		"title": "E-Sign",
 		"route": "/nesscale-sign",
 		"has_permission": "nesscale_sign.api.permission.has_app_permission",

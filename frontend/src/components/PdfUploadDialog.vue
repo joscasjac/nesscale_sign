@@ -1,5 +1,6 @@
 <script setup>
 import { ref, onMounted } from "vue";
+import { Upload } from "@lucide/vue";
 import EditorButton from "./EditorButton.vue";
 import { upload, api } from "../api";
 import { __ } from "../translation";
@@ -55,7 +56,7 @@ async function submit() {
 			class="pdf-drop-zone"
 			@dragover.prevent
 			@drop.prevent="add($event.dataTransfer.files)"
-			><span class="upload-symbol">↑</span><span>{{ __("Click or drag files here to upload") }}</span
+			><span class="upload-symbol"><Upload :size="20" aria-hidden="true" /></span><span>{{ __("Click or drag files here to upload") }}</span
 			><small>{{ __("PDF · up to 10 files · 15 MB total · 100 pages") }}</small
 			><input
 				class="visually-hidden-file"

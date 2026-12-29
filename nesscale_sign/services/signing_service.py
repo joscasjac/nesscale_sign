@@ -100,7 +100,7 @@ class SigningService:
 			},
 			"fields": fields,
 			"pdf_url": self._signed_token_pdf_url(),
-			"consent_text": CONSENT_TEXT,
+			"consent_text": _(CONSENT_TEXT),
 			"consent_version": CONSENT_VERSION,
 		}
 
@@ -263,7 +263,8 @@ class SigningService:
 				"status": SignerStatus.SIGNED,
 				"signed_on": now_datetime(),
 				"consent_version": CONSENT_VERSION,
-				"consent_text": CONSENT_TEXT,
+				# the words this signer read and accepted, in their language
+				"consent_text": _(CONSENT_TEXT),
 				"ip_address": meta.get("ip_address"),
 				"user_agent": meta.get("user_agent"),
 			},
@@ -275,7 +276,7 @@ class SigningService:
 			signer_email=self.signer.signer_email,
 			signer_name=self.signer.signer_name,
 			meta=meta,
-			details=f"Consent {CONSENT_VERSION}: {CONSENT_TEXT}",
+			details=f"Consent {CONSENT_VERSION}: {_(CONSENT_TEXT)}",
 		)
 
 		self._complete_session()

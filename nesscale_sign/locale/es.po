@@ -901,6 +901,9 @@ msgstr "Alto"
 msgid "Height (%)"
 msgstr "Alto (%)"
 
+msgid "I have reviewed this document and agree to sign it electronically."
+msgstr "He revisado este documento y acepto firmarlo electrónicamente."
+
 msgid "Image"
 msgstr "Imagen"
 

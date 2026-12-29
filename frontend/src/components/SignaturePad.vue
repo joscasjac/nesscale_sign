@@ -98,22 +98,6 @@ onMounted(() => {
 </script>
 <template>
 	<div class="signature-pad">
-		<div v-if="mode !== 'Upload'" class="signature-options">
-			<label v-if="mode === 'Type'"
-				>{{ __("Style") }}<select v-model="style" @change="restyle">
-					<option value="Georgia">{{ __("Classic") }}</option>
-					<option value="cursive">{{ __("Handwritten") }}</option>
-					<option value="serif">{{ __("Simple") }}</option>
-				</select></label
-			>
-			<label
-				>{{ __("Ink") }}<select v-model="ink" @change="restyle">
-					<option value="#161b18">{{ __("Black") }}</option>
-					<option value="#174bc2">{{ __("Blue") }}</option>
-					<option value="#b42d27">{{ __("Red") }}</option>
-				</select></label
-			>
-		</div>
 		<div class="tabs compact">
 			<button
 				type="button"
@@ -144,6 +128,22 @@ onMounted(() => {
 			>
 				{{ __("Upload signature") }}
 			</button>
+		</div>
+		<div v-if="mode !== 'Upload'" class="signature-options">
+			<label v-if="mode === 'Type'"
+				>{{ __("Style") }}<select v-model="style" @change="restyle">
+					<option value="Georgia">{{ __("Classic") }}</option>
+					<option value="cursive">{{ __("Handwritten") }}</option>
+					<option value="serif">{{ __("Simple") }}</option>
+				</select></label
+			>
+			<label
+				>{{ __("Ink") }}<select v-model="ink" @change="restyle">
+					<option value="#161b18">{{ __("Black") }}</option>
+					<option value="#174bc2">{{ __("Blue") }}</option>
+					<option value="#b42d27">{{ __("Red") }}</option>
+				</select></label
+			>
 		</div>
 		<label v-if="mode === 'Upload'"
 			>{{ __("Signature image") }}<input
