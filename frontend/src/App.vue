@@ -686,7 +686,8 @@ function editDraft() {
 onMounted(async () => {
 	window.addEventListener("popstate", pop);
 	window.addEventListener("keydown", escapeMenu);
-	try {
+	// the standalone demo has no Frappe session; a real site has no /demo/config to ask for
+	if (!window.csrf_token) try {
 		const r = await fetch("/demo/config");
 		if (r.ok) {
 			const d = await r.json();

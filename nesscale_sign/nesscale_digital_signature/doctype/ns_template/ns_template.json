@@ -225,12 +225,13 @@
   {
    "fieldname": "builder_json",
    "label": "Document builder",
-   "fieldtype": "Long Text"
+   "fieldtype": "Code",
+   "options": "JSON"
   }
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-06-25 10:00:00.000000",
+ "modified": "2026-12-31 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Nesscale Digital Signature",
  "name": "NS Template",
